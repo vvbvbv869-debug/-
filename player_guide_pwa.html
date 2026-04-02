@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل اللاعب الكامل 🏆</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Tajawal',sans-serif;background:#06060f;color:#e8e8f0;direction:rtl;min-height:100vh;}
+.header{background:linear-gradient(135deg,#08081a,#0d1a2e);border-bottom:2px solid #f5c842;padding:16px;position:sticky;top:0;z-index:100;}
+.header-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
+.header-title{font-size:17px;font-weight:900;color:#f5c842;}
+.header-sub{font-size:10px;color:#666;}
+.main-tabs{display:flex;gap:0;border-radius:12px;overflow:hidden;border:1px solid #2a2a4a;}
+.main-tab{flex:1;padding:9px 4px;text-align:center;cursor:pointer;font-size:10px;font-weight:800;font-family:inherit;border:none;background:#0d0d20;color:#444;transition:all 0.2s;}
+.main-tab.t1.active{background:linear-gradient(135deg,#1a2a4a,#0d1e3a);color:#448aff;}
+.main-tab.t2.active{background:linear-gradient(135deg,#1a1800,#2d2600);color:#f5c842;}
+.main-tab.t3.active{background:linear-gradient(135deg,#1a0808,#2d1010);color:#ff5252;}
+.main-tab.t4.active{background:linear-gradient(135deg,#1a0d2a,#2d163d);color:#ce93d8;}
+.main-tab.t5.active{background:linear-gradient(135deg,#0a1a0a,#142814);color:#69f0ae;}
+.main-tab.t6.active{background:linear-gradient(135deg,#1a1a0a,#2d2d14);color:#ffd54f;}
+.sub-tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 14px 0;scrollbar-width:none;}
+.sub-tabs::-webkit-scrollbar{display:none;}
+.sub-tab{flex-shrink:0;padding:6px 12px;border-radius:20px;border:1px solid #2a2a4a;background:rgba(255,255,255,0.03);color:#555;cursor:pointer;font-size:11px;font-weight:700;font-family:inherit;transition:all 0.2s;}
+.sub-tab.active{color:#fff;}
+.sec-tabs{display:flex;gap:0;border-radius:12px;overflow:hidden;border:1px solid #2a2a4a;margin-bottom:12px;}
+.sec-tab{flex:1;padding:8px 4px;text-align:center;cursor:pointer;font-size:10px;font-weight:800;font-family:inherit;border:none;background:#0d0d20;color:#444;transition:all 0.2s;}
+.sec-tab.sa.active{background:linear-gradient(135deg,#1a2a4a,#0d1e3a);color:#448aff;}
+.sec-tab.sb.active{background:linear-gradient(135deg,#0d2818,#162d20);color:#00c853;}
+.sec-tab.sc.active{background:linear-gradient(135deg,#2a1800,#3d2400);color:#ff9800;}
+.sec-tab.sd.active{background:linear-gradient(135deg,#2a0808,#3d1010);color:#ff5252;}
+.container{max-width:580px;margin:0 auto;padding:10px 14px 40px;}
+.card{background:#111128;border-radius:14px;padding:15px;margin-bottom:11px;border:1px solid #2a2a4a;}
+.card-title{font-size:12px;font-weight:800;margin-bottom:11px;display:flex;align-items:center;gap:8px;}
+.badge{font-size:9px;font-weight:800;padding:2px 8px;border-radius:6px;}
+.new-badge{font-size:8px;font-weight:900;padding:1px 6px;border-radius:4px;background:rgba(105,240,174,0.2);color:#69f0ae;border:1px solid rgba(105,240,174,0.3);}
+.step{display:flex;gap:8px;margin-bottom:8px;align-items:flex-start;}
+.snum{min-width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:900;flex-shrink:0;margin-top:1px;}
+.stxt{font-size:11.5px;line-height:1.65;color:#ccc;}
+.stxt strong{color:#e8e8f0;}
+.vlink{display:flex;align-items:center;gap:9px;background:rgba(255,50,50,0.08);border:1px solid rgba(255,50,50,0.2);border-radius:9px;padding:9px 12px;margin-top:8px;text-decoration:none;}
+.vi{font-size:18px;flex-shrink:0;}
+.vinfo{flex:1;}
+.vtitle{font-size:10.5px;font-weight:800;color:#ff5555;margin-bottom:1px;line-height:1.4;}
+.vchan{font-size:9.5px;color:#777;}
+.varr{color:#ff5555;font-size:12px;flex-shrink:0;}
+.tip{background:rgba(68,138,255,0.07);border:1px solid rgba(68,138,255,0.15);border-radius:8px;padding:8px 11px;font-size:11px;color:#aac4ff;margin-top:7px;line-height:1.6;}
+.tip-gr{background:rgba(0,200,83,0.07);border:1px solid rgba(0,200,83,0.17);border-radius:8px;padding:8px 11px;font-size:11px;color:#69f0ae;margin-top:7px;line-height:1.6;}
+.test-item{background:#0d0d22;border-radius:11px;padding:12px;margin-bottom:9px;border:1px solid #2a2a4a;}
+.test-top{display:flex;align-items:center;gap:9px;margin-bottom:9px;}
+.tcirc{position:relative;width:50px;height:50px;flex-shrink:0;}
+.tcirc svg{transform:rotate(-90deg);}
+.tcirc-val{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:11px;font-weight:900;}
+.tinfo{flex:1;}
+.tname{font-size:12px;font-weight:800;margin-bottom:2px;}
+.ttarget{font-size:10px;color:#666;}
+.tgrade{font-size:9px;font-weight:900;padding:2px 7px;border-radius:7px;margin-top:3px;display:inline-block;}
+.tinput-row{display:flex;align-items:center;gap:8px;}
+.tinput{flex:1;background:#1a1a32;border:1px solid #3a3a5a;border-radius:8px;padding:8px;color:#fff;font-size:17px;font-weight:700;text-align:center;outline:none;direction:ltr;font-family:inherit;-webkit-appearance:none;}
+.tunit{color:#666;font-size:11px;min-width:38px;}
+.prog-w{height:4px;background:rgba(255,255,255,0.06);border-radius:2px;overflow:hidden;margin-top:7px;}
+.prog-f{height:100%;border-radius:2px;transition:width 0.5s;}
+.submit-btn{width:100%;padding:12px;border-radius:10px;border:none;cursor:pointer;font-size:13px;font-weight:900;font-family:inherit;margin-top:6px;}
+.submitted{text-align:center;padding:10px;font-weight:700;font-size:12px;}
+.overall{border-radius:13px;padding:18px;text-align:center;margin-bottom:12px;border:2px solid;}
+.overall-grade{font-size:52px;font-weight:900;margin-bottom:5px;}
+.fail-item{background:#0d0d22;border-radius:11px;padding:12px;margin-bottom:8px;border-right:3px solid;}
+.fail-title{font-size:11px;font-weight:800;margin-bottom:7px;}
+.fail-action{display:flex;gap:8px;margin-bottom:6px;}
+.fail-icon{font-size:13px;flex-shrink:0;}
+.fail-txt{font-size:11px;line-height:1.6;color:#bbb;}
+.fail-txt strong{color:#e8e8f0;}
+</style>
+  <meta name="theme-color" content="#06060f">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="دليل اللاعب">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2306060f'/><text y='.9em' font-size='80'>⚽</text></svg>">
+  <link rel="manifest" id="pwa-manifest">
+</head>
+<body>
+<div class="header">
+  <div class="header-top">
+    <div>
+      <div class="header-sub">🏆 دليل التطوير الشامل</div>
+      <div class="header-title">اللاعب الكامل</div>
+    </div>
+  </div>
+  <div class="main-tabs" id="main-tabs">
+    <button class="main-tab t1 active" onclick="setMain(0,this)">🔵 تقني</button>
+    <button class="main-tab t2" onclick="setMain(1,this)">🟡 تكتيكي</button>
+    <button class="main-tab t3" onclick="setMain(2,this)">🔴 بدني</button>
+    <button class="main-tab t4" onclick="setMain(3,this)">🟣 ذهني</button>
+    <button class="main-tab t5" onclick="setMain(4,this)">🟢 حياة</button>
+    <button class="main-tab t6" onclick="setMain(5,this)">⚙️ تطوير</button>
+  </div>
+  <div class="sub-tabs" id="sub-tabs"></div>
+</div>
+<div class="container">
+  <div class="sec-tabs" id="sec-tabs">
+    <button class="sec-tab sa active" onclick="setSec(0,this)">📋 كيف أسوي</button>
+    <button class="sec-tab sb" onclick="setSec(1,this)">✅ كيف أتقن</button>
+    <button class="sec-tab sc" onclick="setSec(2,this)">🎯 اختبار</button>
+    <button class="sec-tab sd" onclick="setSec(3,this)">❌ لو فشلت</button>
+  </div>
+  <div id="content"></div>
+</div>
+<script>
+const DATA = [
+  {id:'tech',label:'🔵 تقني',color:'#448aff',skills:[
+    {id:'t1',name:'تمرير الجدار',emoji:'⚽',
+     how:[{t:'قف خطوة ونص من الجدار — ركبتاك مثنيتان — نظرك للأمام مو للكرة'},{t:'مرر بباطن القدم — الكرة تلمس الأرض <strong>مرة واحدة</strong> وترتد'},{t:'باطن قدمك ينتظرها ويرسلها — <strong>لمسة واحدة فقط</strong>'},{t:'قبل كل تمريرة التفت يمين ويسار'},{t:'آخر 5 دقائق بالقدم الضعيفة فقط'}],
+     master:[{t:'<strong>لمسة واحدة دائماً</strong> — لمستين = ما اتقنته'},{t:'الكرة بخط مستقيم — لو انحرفت = ضربتك غلط'},{t:'نظرك للأمام طوال الوقت'},{t:'30 ثانية متواصلة بدون خطأ'}],
+     tests:[{n:'تمرير متواصل',tgt:'30 ثانية',unit:'ثانية',max:60},{n:'قدم ضعيفة',tgt:'15 ثانية',unit:'ثانية',max:30},{n:'بدون نظر للكرة',tgt:'10 تمريرات',unit:'تمريرة',max:20}],
+     fail:[{lvl:'الكرة تنحرف',color:'#448aff',actions:[{i:'👣',t:'وجهك مباشرة للجدار مو بزاوية'},{i:'🦶',t:'ضرب بباطن القدم الصحيح — وسط القدم الداخلي'},{i:'📏',t:'قرّب من الجدار خطوة'}]},{lvl:'القدم الضعيفة صعبة',color:'#ce93d8',actions:[{i:'🐢',t:'<strong>أبطئ كثيراً</strong> — الدقة قبل السرعة'},{i:'📅',t:'5 دقائق يومياً للقدم الضعيفة فقط'}]}],
+     video:{title:'Coaching Soccer ~ How to do a Wall Pass',channel:'Online Soccer Academy',url:'https://www.youtube.com/watch?v=L7gfjaX2ve0'},
+     tip:'💡 اللمسة الأولى النظيفة = 0.5 ثانية إضافية للتفكير'},
+    {id:'t2',name:'السيطرة اللصيقة',emoji:'⚽',
+     how:[{t:'حدد مساحة مترين × مترين'},{t:'تحرك بالكرة داخل المساحة — <strong>الكرة لا تبتعد أكثر من 30 سم</strong>'},{t:'استخدم داخل وخارج القدم بالتناوب'},{t:'كل 5 ثواني انطلق فجأة 3 أمتار ثم ارجع'},{t:'ركّز على اللمسة التوجيهية — الكرة أمامك مو على الجانب'}],
+     master:[{t:'الكرة لا تبتعد أكثر من 30 سم في أي لحظة'},{t:'تغيير الاتجاه بدون إبطاء'},{t:'3 دقائق بسيطرة كاملة بدون خروج من المساحة'}],
+     tests:[{n:'سيطرة في المساحة',tgt:'3 دقائق',unit:'دقيقة',max:5},{n:'تغيير اتجاه مفاجئ',tgt:'10 تغييرات',unit:'تغيير',max:15},{n:'انطلاق + سيطرة',tgt:'8 انطلاقات',unit:'انطلاقة',max:12}],
+     fail:[{lvl:'الكرة تبتعد كثيراً',color:'#ff5252',actions:[{i:'🐢',t:'<strong>أبطئ كثيراً</strong> — الهدف السيطرة مو السرعة'},{i:'👣',t:'خطوات أصغر وأكثر'}]}],
+     video:{title:'Learn The Art of CLOSE CONTROL! Football Dribbling Skills',channel:'7MLC',url:'https://www.youtube.com/watch?v=9Vc2OY7MiSw'},
+     tip:'💡 الكرة الملصوقة = المدافع لا يقدر يسرقها'},
+    {id:'t3',name:'المراوغة والإيهام',emoji:'⚽',
+     how:[{t:'<strong>الإيهام الجسدي:</strong> حرّك كتفك لليمين — انطلق لليسار. كرر 20 مرة'},{t:'<strong>Step Over:</strong> دوّر قدمك فوق الكرة للخارج ثم انطلق للداخل'},{t:'<strong>تغيير السرعة:</strong> امشِ ببطء ثم انطلق فجأة'},{t:'<strong>الوقفة المفاجئة:</strong> توقف حاد ثم انطلق في اتجاه مختلف'},{t:'كل مهارة 15 مرة قبل ما تنتقل للتالية'}],
+     master:[{t:'الإيهام يبدو <strong>طبيعياً وغير متكلّف</strong>'},{t:'المدافع الوهمي لا يتوقع حركتك'},{t:'تنفذ المهارة بالقدمين بنفس الجودة'}],
+     tests:[{n:'إيهام ناجح',tgt:'8 من 10',unit:'من 10',max:10},{n:'Step Over',tgt:'10 مرات متواصلة',unit:'مرة',max:15},{n:'تغيير السرعة',tgt:'8 انطلاقات',unit:'انطلاقة',max:12}],
+     fail:[{lvl:'الإيهام متكلّف',color:'#ff9800',actions:[{i:'🔄',t:'كرر 100 مرة — التكرار يجعله طبيعياً'},{i:'🪞',t:'تمرّن أمام المرآة'}]}],
+     video:{title:'The Art of The Body Feint',channel:'7MLC',url:'https://www.youtube.com/watch?v=eMz_5_jp4Tw'},
+     tip:'💡 المراوغة = إيهام + سرعة + قرار صحيح'},
+    {id:'t4',name:'التسديد',emoji:'⚽',
+     how:[{t:'<strong>وضعية الجسم:</strong> قدم الارتكاز بجانب الكرة — ليس خلفها ولا أمامها'},{t:'<strong>منطقة الضرب:</strong> وسط القدم الداخلي للدقة — ظهر القدم للقوة'},{t:'<strong>النظر:</strong> للكرة عند الضرب — ثم للهدف'},{t:'<strong>المتابعة:</strong> رجلك تكمل للأمام بعد الضرب'},{t:'ابدأ من مسافة قريبة ثم ابعد تدريجياً'}],
+     master:[{t:'الكرة تذهب أين تريد'},{t:'القوة والدقة في نفس الوقت'},{t:'التسديد بالقدمين بنفس الجودة'}],
+     tests:[{n:'دقة التسديد',tgt:'7 من 10',unit:'من 10',max:10},{n:'قدم ضعيفة',tgt:'5 من 10',unit:'من 10',max:10},{n:'من بعيد',tgt:'4 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'الكرة تطير فوق الهدف',color:'#ff5252',actions:[{i:'👣',t:'قدم الارتكاز <strong>بجانب الكرة مو خلفها</strong>'},{i:'👁️',t:'نظرك للكرة عند الضرب'}]},{lvl:'الكرة تنحرف جانبياً',color:'#f5c842',actions:[{i:'🦶',t:'ضرب بوسط القدم الداخلي بالضبط'},{i:'🏃',t:'جسمك فوق الكرة — مو راجع للخلف'}]}],
+     video:{title:'The Ultimate Guide to Shooting with Power and Accuracy in Football',channel:'YouTube',url:'https://www.youtube.com/watch?v=vZ1G5mCAf_c'},
+     tip:'💡 الدقة أهم من القوة — المحترف يسدد بدقة أولاً'},
+    {id:'t5',name:'الاستلام بالصدر والفخذ',emoji:'⚽',
+     how:[{t:'<strong>بالصدر:</strong> وسّع صدرك — عند الاستلام اسحبه للخلف لامتصاص الكرة'},{t:'<strong>بالفخذ:</strong> ارفع فخذك أفقياً — عند وصول الكرة انزّل الفخذ'},{t:'<strong>الهدف:</strong> الكرة تنزل قريبة من قدميك'},{t:'ارمِ الكرة لأعلى وتمرن بالتناوب'},{t:'ابدأ بكرة بطيئة ثم زد السرعة'}],
+     master:[{t:'الكرة تنزل <strong>مباشرة تحت قدميك</strong>'},{t:'الاستلام سلس بدون ارتداد'},{t:'تستلم وتتحرك في نفس الحركة'}],
+     tests:[{n:'استلام بالصدر',tgt:'8 من 10 ناجحة',unit:'من 10',max:10},{n:'استلام بالفخذ',tgt:'7 من 10 ناجحة',unit:'من 10',max:10},{n:'استلام + تحرك',tgt:'6 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'الكرة ترتد بعيداً',color:'#448aff',actions:[{i:'⬅️',t:'<strong>اسحب الجزء الجسمي للخلف</strong> لحظة الاستلام'},{i:'🐢',t:'تمرن بكرة بطيئة جداً أولاً'}]}],
+     video:{title:'How to Catch/Control the Ball with the Chest Tutorial',channel:'YouTube',url:'https://www.youtube.com/watch?v=Xap_aPjoHew'},
+     tip:'💡 الاستلام الجيد = الكرة تحت سيطرتك فوراً'},
+    {id:'t6',name:'القدم الضعيفة',emoji:'⚽',
+     how:[{t:'<strong>5 دقائق يومياً</strong> بالقدم الضعيفة فقط — هذا أهم شيء'},{t:'ابدأ من مسافة قريبة جداً — متر واحد من الجدار'},{t:'الكتف المعاكس يتقدم مع كل ضربة — يساعد التوازن'},{t:'الدقة أهم من القوة'},{t:'كل أسبوع ابعد خطوة'}],
+     master:[{t:'15 ثانية متواصلة بالقدم الضعيفة'},{t:'الكرة تذهب لنفس النقطة كل مرة'},{t:'لا تحتاج تفكر في أي قدم تستخدم'}],
+     tests:[{n:'تمرير متواصل',tgt:'15 ثانية',unit:'ثانية',max:30},{n:'دقة التمرير',tgt:'7 من 10',unit:'من 10',max:10},{n:'تسديد بالضعيفة',tgt:'5 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'الضربة غير دقيقة',color:'#ce93d8',actions:[{i:'🐢',t:'أبطئ كثيراً — الدقة قبل كل شيء'},{i:'📅',t:'5 دقائق يومياً — الاستمرارية هي السر'}]}],
+     video:{title:'HOW TO IMPROVE YOUR WEAK FOOT | Easy steps and training drills',channel:'YouTube',url:'https://www.youtube.com/watch?v=EW4N16-0obw'},
+     tip:'💡 بعد 3 أشهر من 5 دقائق يومياً — ستُفاجأ بالنتيجة'},
+    {id:'t7',name:'الرأسيات',emoji:'⚽',
+     how:[{t:'<strong>منطقة الضرب:</strong> مقدمة الجبهة الصلبة — مو أعلى الرأس'},{t:'<strong>الرقبة:</strong> ثبّت رقبتك عند الضرب — لا تترخّى'},{t:'<strong>العينان:</strong> مفتوحتان وعلى الكرة حتى لحظة الضرب'},{t:'<strong>الجسم:</strong> مائل للخلف قليلاً ثم يندفع للأمام'},{t:'ابدأ بكرة تمسكها بيدك وتضربها برأسك'}],
+     master:[{t:'الكرة تذهب بالاتجاه الذي تريده'},{t:'الضرب لا يؤلم — إذا آلمك = تضرب بالمكان الخطأ'},{t:'تضرب وأنت تقفز وواقف بنفس الجودة'}],
+     tests:[{n:'رأسية واقفاً',tgt:'7 من 10',unit:'من 10',max:10},{n:'رأسية وأنت تقفز',tgt:'5 من 10',unit:'من 10',max:10},{n:'توجيه الكرة',tgt:'6 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'الرأسية تؤلم',color:'#ff5252',actions:[{i:'🎯',t:'تضرب بأعلى الرأس مو بالجبهة — <strong>مقدمة الجبهة الصلبة</strong>'},{i:'💪',t:'ثبّت رقبتك — الرقبة المسترخية تسبب الألم'}]}],
+     video:{title:'How to Head a Soccer Ball | Football',channel:'YouTube',url:'https://www.youtube.com/watch?v=sanNB7_HmNQ'},
+     tip:'💡 الرأسية الجيدة = مقدمة الجبهة + رقبة مثبّتة + عينان مفتوحتان'},
+    {id:'t8',name:'الكرات الثابتة',emoji:'⚽',
+     how:[{t:'<strong>ركلة الحرة:</strong> ضع الكرة — 3 خطوات للخلف — ضرب بظهر القدم'},{t:'<strong>ركلة الزاوية:</strong> ضرب بباطن القدم لمنتصف المرمى'},{t:'<strong>الجزاء:</strong> قرر الاتجاه قبل الضرب — لا تغير قرارك — ضرب بثقة'},{t:'تمرن على كل نوع 10 مرات في كل جلسة'}],
+     master:[{t:'الحرة تتجاوز الحائط وتذهب للزاوية'},{t:'الجزاء لنفس الزاوية كل مرة'},{t:'الزاوية تصل لمنتصف المرمى'}],
+     tests:[{n:'دقة الحرة',tgt:'5 من 10',unit:'من 10',max:10},{n:'ضربة الجزاء',tgt:'7 من 10',unit:'من 10',max:10},{n:'ركلة الزاوية',tgt:'5 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'الحرة تذهب عشوائياً',color:'#ff9800',actions:[{i:'🎯',t:'قرر الزاوية قبل الضرب وألزم نفسها'},{i:'🔄',t:'تمرن بدون حائط أولاً'}]}],
+     video:{title:'5 BEST WAYS to SCORE PENALTY KICKS',channel:'YouTube',url:'https://www.youtube.com/watch?v=YrH-Hky1WI0'},
+     tip:'💡 الكرة الثابتة = فرصة مضمونة — تمرن عليها أكثر'},
+
+  {id:'t9',name:'التمريرة الأولى',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الإعداد الذهني:</strong> قبل وصول الكرة قرر وين ستمررها'},{t:'<strong>الجسم:</strong> افتح جسمك بزاوية 45 درجة نحو اتجاه التمريرة'},{t:'<strong>اللمسة:</strong> باطن القدم يستقبل الكرة ويوجهها في نفس الحركة'},{t:'<strong>القوة:</strong> مناسبة للمسافة — مو قوية جداً ومو ضعيفة'},{t:'تمرين: مرر للجدار وأعد التمرير فوراً بدون توقف — 20 مرة'}],
+   master:[{t:'<strong>تقرر قبل الاستلام</strong> وين ستمرر في 8 من 10'},{t:'التمرير سريع ودقيق في نفس الوقت'},{t:'تنفذها بالقدمين بنفس الجودة'}],
+   tests:[{n:'تمريرة أولى دقيقة',tgt:'8 من 10',unit:'من 10',max:10},{n:'سرعة التنفيذ',tgt:'أقل من ثانية',unit:'ثانية',max:3},{n:'بالقدم الضعيفة',tgt:'6 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'تتأخر في التمرير',color:'#448aff',actions:[{i:'👁️',t:'<strong>قرر قبل الاستلام</strong> — الالتفات يساعدك'},{i:'🐢',t:'تمرن ببطء حتى يصير التفكير تلقائياً'}]}],
+   video:{title:'The Ultimate Guide to Passing in Football',channel:'YouTube',url:'https://www.youtube.com/watch?v=PLG7nG1EWZM'},
+   tip:'💡 أسرع لاعب في الملعب = اللاعب الذي يفكر قبل الاستلام'},
+  {id:'t10',name:'الاستلام والدوران',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>قبل الاستلام:</strong> التفت وتأكد أن خلفك آمن'},{t:'<strong>اللمسة الأولى:</strong> وجّه الكرة للجانب الآمن بباطن أو خارج القدم'},{t:'<strong>الدوران:</strong> جسمك يدور مع الكرة في نفس الحركة'},{t:'<strong>الاتجاه:</strong> دائماً نحو المساحة المفتوحة'},{t:'تمرين: جدار — استلم — دُر — مرر من الاتجاه الآخر. 15 مرة'}],
+   master:[{t:'الاستلام والدوران حركة واحدة سلسة'},{t:'تنتهي من الدوران في أقل من ثانية'},{t:'تنفذها تحت الضغط بدون خسارة الكرة'}],
+   tests:[{n:'استلام ودوران نظيف',tgt:'8 من 10',unit:'من 10',max:10},{n:'سرعة الدوران',tgt:'أقل من ثانية',unit:'ثانية',max:3},{n:'تحت ضغط وهمي',tgt:'7 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'تخسر الكرة',color:'#ff9800',actions:[{i:'👁️',t:'<strong>التفت أولاً</strong> قبل الاستلام'},{i:'🐢',t:'تمرن ببطء — الحركة السلسة بالتكرار'}]}],
+   video:{title:'The Art of Receiving to Turn',channel:'YouTube',url:'https://www.youtube.com/watch?v=OrzD1myR3M8'},
+   tip:'💡 الاستلام والدوران = تحويل الضغط لهجوم في ثانية'},
+  {id:'t11',name:'دريبل المساحات الضيقة',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الجسم منخفض:</strong> ركبتاك مثنيتان — مركز ثقل منخفض'},{t:'<strong>الكرة قريبة جداً:</strong> لا تبتعد أكثر من 20 سم'},{t:'<strong>لمسات صغيرة:</strong> خطوات كثيرة قصيرة أفضل من خطوات طويلة'},{t:'<strong>النظر للأمام:</strong> اقرأ المساحة — لا تنظر للكرة'},{t:'تمرين: ضع 4 كراسي بمسافة متر — تنقل بالكرة بينها'}],
+   master:[{t:'تتنقل بين المدافعين بدون خسارة الكرة'},{t:'الكرة لصيقة بقدمك في أضيق المساحات'},{t:'3 دقائق بين الكراسي بدون لمسها'}],
+   tests:[{n:'دريبل بين الكراسي',tgt:'3 دقائق',unit:'دقيقة',max:5},{n:'بدون خسارة الكرة',tgt:'8 من 10',unit:'من 10',max:10},{n:'سرعة التنقل',tgt:'5 ثواني بين كرسيين',unit:'ثانية',max:10}],
+   fail:[{lvl:'الكرة تبتعد',color:'#ff5252',actions:[{i:'⬇️',t:'<strong>انخفض أكثر</strong> — مركز ثقل منخفض = سيطرة أفضل'},{i:'🐢',t:'أبطئ جداً — السرعة بعد الإتقان'}]}],
+   video:{title:'5 Dribbling Drills You Can Do At Home | Small Space Dribbling',channel:'YouTube',url:'https://www.youtube.com/watch?v=oC9NIqqX5Tw'},
+   tip:'💡 البطولات كلها مساحات ضيقة — هذه المهارة الأهم فيها'},
+  {id:'t12',name:'Volley و Half Volley',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>Volley:</strong> الكرة في الهواء — اضربها قبل ما تلمس الأرض بظهر القدم'},{t:'<strong>Half Volley:</strong> اضرب الكرة فور ما ترتد عن الأرض — أول لحظة'},{t:'<strong>العين على الكرة:</strong> لا تنظر للهدف — ركّز على نقطة الضرب'},{t:'<strong>التوازن:</strong> ذراعاك مفتوحتان — رجل الارتكاز ثابتة'},{t:'تمرين: ارمِ الكرة لأعلى واضربها Volley — 20 مرة'}],
+   master:[{t:'الكرة تذهب بالاتجاه المطلوب في 7 من 10'},{t:'توقيت الضرب صحيح'},{t:'تنفذها بالقدمين'}],
+   tests:[{n:'Volley على الهدف',tgt:'6 من 10',unit:'من 10',max:10},{n:'Half Volley',tgt:'6 من 10',unit:'من 10',max:10},{n:'توقيت الضرب',tgt:'7 من 10 صحيح',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة تطير بعيداً',color:'#ff5252',actions:[{i:'👁️',t:'<strong>عينك على الكرة</strong> حتى لحظة الضرب'},{i:'⏱️',t:'تمرن على التوقيت ببطء أولاً'}]}],
+   video:{title:'Master the VOLLEY shot with this tutorial',channel:'YouTube',url:'https://www.youtube.com/watch?v=y0CBWGghI64'},
+   tip:'💡 أهداف البطولات كثيراً Volley — أتقنها وتميّز'},
+  {id:'t13',name:'الكرة الخارجية (Trivela)',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>منطقة الضرب:</strong> الجزء الخارجي من القدم — عظمة الخنصر'},{t:'<strong>الجسم:</strong> مائل قليلاً نحو الداخل — الضربة من الخارج للداخل'},{t:'<strong>الاستخدام:</strong> تمرير بدون إبطاء + تسديد بزاوية + خداع المدافع'},{t:'<strong>القوس:</strong> الكرة تأخذ انحناءً طبيعياً حسب القدم'},{t:'تمرين: مرر للجدار بالخارجية 20 مرة — ركّز على الدقة'}],
+   master:[{t:'التمرير بالخارجية بدون توقف أو تهيئة'},{t:'المدافع لا يتوقع الاتجاه'},{t:'7 من 10 دقيقة'}],
+   tests:[{n:'تمرير بالخارجية',tgt:'7 من 10',unit:'من 10',max:10},{n:'تسديد بالخارجية',tgt:'5 من 10',unit:'من 10',max:10},{n:'بدون إبطاء',tgt:'6 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة تنحرف كثيراً',color:'#448aff',actions:[{i:'🦶',t:'تأكد من منطقة الضرب — عظمة الخنصر بالضبط'},{i:'🐢',t:'أبطئ وتمرن على الدقة قبل السرعة'}]}],
+   video:{title:'How to Shoot with the Outside of the Foot / Trivela',channel:'YouTube',url:'https://www.youtube.com/watch?v=2_ORm8AWSnE'},
+   tip:'💡 الكرة الخارجية = سلاح سري — قليل من اللاعبين يتقنها'},
+  {id:'t14',name:'الـ Chip Shot',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الفكرة:</strong> ترفع الكرة فوق الحارس — مو تسدد بقوة'},{t:'<strong>الضرب:</strong> أصابع القدم تضرب تحت الكرة — حركة قصيرة وسريعة'},{t:'<strong>لا متابعة:</strong> الرجل تتوقف بعد الضرب'},{t:'<strong>التوقيت:</strong> لما الحارس يخرج من المرمى'},{t:'تمرين: ارمِ الكرة للأمام قليلاً واضربها Chip — ركّز على الارتفاع'}],
+   master:[{t:'الكرة ترتفع بشكل قوسي وتنزل بدقة'},{t:'تتقن توقيت استخدامها'},{t:'6 من 10 ناجحة'}],
+   tests:[{n:'Chip ناجحة',tgt:'6 من 10',unit:'من 10',max:10},{n:'الارتفاع المناسب',tgt:'7 من 10',unit:'من 10',max:10},{n:'توقيت الاستخدام',tgt:'5 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة ما ترتفع',color:'#ff9800',actions:[{i:'🦶',t:'اضرب <strong>تحت الكرة</strong> بأصابع القدم — مو وسطها'},{i:'✋',t:'لا متابعة للرجل — حركة قصيرة وحادة فقط'}]}],
+   video:{title:'Learn The Chip Shot | How To Chip The Goalkeeper Tutorial',channel:'YouTube',url:'https://www.youtube.com/watch?v=0rIJidPAzLM'},
+   tip:'💡 الـ Chip الناجح من أجمل المواقف في كرة القدم'},
+  {id:'t15',name:'ضربة الكعب',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الفكرة:</strong> الكرة خلفك — تضربها بكعبك للخلف أو الجانب'},{t:'<strong>الكعب:</strong> يضرب وسط الكرة — مو أعلى ومو أسفل'},{t:'<strong>الاستخدام:</strong> تمريرة مفاجئة للزميل خلفك — يخدع المدافع'},{t:'<strong>لا تبالغ:</strong> استخدمها في المكان الصحيح فقط'},{t:'تمرين: امشِ ببطء وبعد كل 3 خطوات مرر بالكعب للجدار'}],
+   master:[{t:'التمرير بالكعب يذهب لنقطة محددة'},{t:'تستخدمها في اللحظة المناسبة'},{t:'6 من 10 دقيقة'}],
+   tests:[{n:'دقة الكعب',tgt:'6 من 10',unit:'من 10',max:10},{n:'التوقيت الصحيح',tgt:'5 من 10',unit:'من 10',max:10},{n:'بدون نظر للخلف',tgt:'5 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة تنحرف',color:'#ce93d8',actions:[{i:'🦶',t:'الكعب يضرب <strong>وسط الكرة</strong> بالضبط'},{i:'🐢',t:'تمرن ببطء شديد — الإحساس بالتكرار'}]}],
+   video:{title:'Learn CRAZY Backheel Pass - Football Skill Tutorial',channel:'YouTube',url:'https://www.youtube.com/watch?v=In8bhnSGAmc'},
+   tip:'💡 الكعب في اللحظة الصحيحة = إبداع حقيقي'},
+  {id:'t16',name:'التمرير العميق (Through Ball)',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الفكرة:</strong> تمرير خلف خط الدفاع مباشرة لزميلك المنطلق'},{t:'<strong>التوقيت:</strong> مرر في لحظة انطلاق زميلك — مو قبلها ومو بعدها'},{t:'<strong>القوة:</strong> تكفي للوصول لكن لا تبعد كثيراً'},{t:'<strong>الاتجاه:</strong> في المساحة أمام زميلك — مو لقدميه'},{t:'تمرين: مرر للجدار وأنت تتخيل زميلاً منطلقاً — 15 مرة'}],
+   master:[{t:'التمريرة تصل بالتوقيت الصحيح في 7 من 10'},{t:'القوة مناسبة — لا تعدو ولا تقصر'},{t:'تقرأ حركة الزميل قبل التمرير'}],
+   tests:[{n:'دقة Through Ball',tgt:'6 من 10',unit:'من 10',max:10},{n:'توقيت التمرير',tgt:'7 من 10',unit:'من 10',max:10},{n:'قوة مناسبة',tgt:'7 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'التمريرة تصل متأخرة',color:'#448aff',actions:[{i:'⏱️',t:'مرر <strong>في لحظة انطلاق</strong> زميلك'},{i:'👁️',t:'راقب حركة زميلك قبل التمرير'}]}],
+   video:{title:'Become an assist machine | Through ball tutorial',channel:'YouTube',url:'https://www.youtube.com/watch?v=Wcee52kwWjg'},
+   tip:'💡 الـ Through Ball الصحيحة = فرصة هدف مضمونة'},
+  {id:'t17',name:'الكرة بالنعل (Sole Control)',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>Roll:</strong> دحرج الكرة بالنعل للأمام والخلف — أساس السيطرة'},{t:'<strong>Pull Back:</strong> اسحب الكرة للخلف بالنعل فجأة — يخدع المدافع'},{t:'<strong>الاستلام:</strong> ضع النعل فوق الكرة القادمة لتثبيتها فوراً'},{t:'<strong>التنقل:</strong> النعل يساعدك تغير اتجاه الكرة بلمسة واحدة'},{t:'تمرين: 5 دقائق نعل فقط — Roll يمين + يسار + Pull Back بدون توقف'}],
+   master:[{t:'النعل يصير جزءاً طبيعياً من لعبك'},{t:'Pull Back بدون تردد'},{t:'5 دقائق متواصلة بدون أخطاء'}],
+   tests:[{n:'Roll متواصل',tgt:'3 دقائق',unit:'دقيقة',max:5},{n:'Pull Back',tgt:'8 من 10 نظيفة',unit:'من 10',max:10},{n:'استلام بالنعل',tgt:'8 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'النعل غير مريح',color:'#448aff',actions:[{i:'🔄',t:'5 دقائق يومياً — العادة بالتكرار'},{i:'🐢',t:'ابدأ ببطء شديد — السيطرة قبل السرعة'}]}],
+   video:{title:'How To Master The Ball In Tight Spaces | 5 Minute Sole Ball Mastery',channel:'YouTube',url:'https://www.youtube.com/watch?v=DGrBmB3fTvc'},
+   tip:'💡 النعل = أداة سرية للسيطرة في أضيق المساحات'},
+  {id:'t18',name:'الكرة الهوائية الطويلة',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الضرب:</strong> ظهر القدم يضرب أسفل الكرة — يعطيها الارتفاع والمسافة'},{t:'<strong>الرجل المتأرجحة:</strong> تنطلق من الخلف وتكمل للأمام بعد الضرب'},{t:'<strong>قدم الارتكاز:</strong> بجانب الكرة — مائلة للخارج قليلاً'},{t:'<strong>الجسم:</strong> مائل للخلف قليلاً — يساعد على الارتفاع'},{t:'تمرين: مرر بمسافات مختلفة — 10م ثم 20م ثم 30م'}],
+   master:[{t:'الكرة تصل بدقة لمسافة 30 متر'},{t:'الكرة تنزل عند زميلك — مو تطير بعيداً'},{t:'6 من 10 دقيقة'}],
+   tests:[{n:'دقة من 30م',tgt:'6 من 10',unit:'من 10',max:10},{n:'ارتفاع مناسب',tgt:'7 من 10',unit:'من 10',max:10},{n:'بالقدم الضعيفة',tgt:'5 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة ما ترتفع',color:'#ff9800',actions:[{i:'🦶',t:'اضرب <strong>أسفل الكرة</strong> بظهر القدم'},{i:'↩️',t:'جسمك مائل للخلف — مو للأمام'}]}],
+   video:{title:'Master the PING | How to Play Long Passes in Football',channel:'YouTube',url:'https://www.youtube.com/watch?v=BYIIh_g5x1s'},
+   tip:'💡 اللونج بول الجيدة تغير إيقاع المباراة كاملاً'},
+  {id:'t19',name:'التمرير المائل (Diagonal)',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الهدف:</strong> تمرير بزاوية مائلة يغير إيقاع الهجوم ويفتح المساحة'},{t:'<strong>الاتجاه:</strong> من الوسط للجناح أو بالعكس بزاوية 45 درجة'},{t:'<strong>القوة:</strong> أقوى من التمريرة العادية — المسافة أطول'},{t:'<strong>التوقيت:</strong> لما الدفاع منزلق لجهة — مرر للجهة الأخرى'},{t:'تمرين: مرر للجدار بزوايا مختلفة — 30° ثم 45° ثم 60°'}],
+   master:[{t:'التمريرة تصل بدقة في 7 من 10'},{t:'تختار الزاوية الصحيحة تلقائياً'},{t:'تفتح مساحة للزميل'}],
+   tests:[{n:'دقة الدياغونال',tgt:'7 من 10',unit:'من 10',max:10},{n:'اختيار التوقيت',tgt:'6 من 10',unit:'من 10',max:10},{n:'بالقدم الضعيفة',tgt:'5 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'التمريرة تنحرف',color:'#448aff',actions:[{i:'📐',t:'الجسم <strong>موجّه للاتجاه المطلوب</strong> قبل الضرب'},{i:'🦶',t:'باطن القدم للدقة — ظهر القدم للمسافة'}]}],
+   video:{title:'Switch of Play Passing Drill | Football Coaching',channel:'YouTube',url:'https://www.youtube.com/watch?v=5lYvdlhTWrA'},
+   tip:'💡 التمرير المائل = تحريك الدفاع كله بتمريرة واحدة'},
+  {id:'t20',name:'التمرير بالرأس',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>إعادة التوجيه:</strong> وجّه الكرة الهوائية لزميلك — بدون قوة إضافية'},{t:'<strong>الرأسية الهجومية:</strong> اندفع للأمام واضرب بقوة نحو المرمى'},{t:'<strong>الاتجاه:</strong> الجبهة توجّه الكرة — حرّك رقبتك للاتجاه المطلوب'},{t:'<strong>التوقيت:</strong> اقفز في اللحظة الصحيحة'},{t:'تمرين: ارمِ الكرة لأعلى ووجّهها بالرأس لنقطة على الجدار'}],
+   master:[{t:'الكرة تذهب للاتجاه المطلوب في 7 من 10'},{t:'القوة مناسبة للموقف'},{t:'التوقيت صحيح في الهواء'}],
+   tests:[{n:'إعادة التوجيه',tgt:'7 من 10',unit:'من 10',max:10},{n:'رأسية هجومية',tgt:'6 من 10',unit:'من 10',max:10},{n:'توقيت القفز',tgt:'7 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة تنحرف',color:'#ff5252',actions:[{i:'🎯',t:'ركّز على <strong>نقطة الاتصال</strong> بالجبهة بالضبط'},{i:'🔄',t:'تمرن بكرة بطيئة أولاً'}]}],
+   video:{title:'Be UNSTOPPABLE in the air - how to improve heading',channel:'YouTube',url:'https://www.youtube.com/watch?v=Fyp4M70M6Hw'},
+   tip:'💡 الرأسية الجيدة سلاح نادر — يميزك في البطولات'},
+  {id:'t21',name:'الكرة المعلّقة (Lofted Pass)',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الفرق عن اللونج بول:</strong> أقصر مسافة وأكثر دقة'},{t:'<strong>الضرب:</strong> أسفل الكرة بباطن القدم — يعطيها ارتفاعاً مع دوران'},{t:'<strong>الهدف:</strong> الكرة تتجاوز المدافعين وتنزل خلف خط الدفاع'},{t:'<strong>القوة:</strong> أقل من اللونج بول — الدقة أهم'},{t:'تمرين: حدد نقطة وحاول وصول الكرة لها عبر قوس'}],
+   master:[{t:'الكرة تأخذ القوس المطلوب في 6 من 10'},{t:'تتجاوز الحائط الوهمي وتنزل بدقة'},{t:'تستخدمها في اللحظة الصحيحة'}],
+   tests:[{n:'دقة اللوفتد',tgt:'6 من 10',unit:'من 10',max:10},{n:'القوس المناسب',tgt:'7 من 10',unit:'من 10',max:10},{n:'تجاوز الحائط',tgt:'5 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة ما تأخذ قوساً',color:'#448aff',actions:[{i:'🦶',t:'اضرب <strong>أسفل الكرة</strong> بباطن القدم'},{i:'📐',t:'الجسم يميل للخلف قليلاً عند الضرب'}]}],
+   video:{title:'How to play a LOFTED PASS',channel:'YouTube',url:'https://www.youtube.com/watch?v=9ta2qz3JzpY'},
+   tip:'💡 اللوفتد باس = مفتاح تجاوز الكتلة الدفاعية'},
+  {id:'t22',name:'الـ Panenka',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الفكرة:</strong> ضربة جزاء بالشبشبة — الكرة للوسط ببطء'},{t:'<strong>الخطوات:</strong> نفس خطوات الجزاء العادية — لا تغير أي شيء'},{t:'<strong>الضرب:</strong> في آخر لحظة — أصابع القدم تحت الكرة برفق'},{t:'<strong>الثقة:</strong> لا تتردد — التردد يدمر الـ Panenka'},{t:'<strong>الخطر:</strong> لو الحارس ما تحرك = الكرة تنزل بين يديه'}],
+   master:[{t:'الكرة ترتفع وتنزل في وسط المرمى'},{t:'خطواتك تبدو طبيعية — الحارس لا يتوقعها'},{t:'7 من 10 ناجحة'}],
+   tests:[{n:'Panenka ناجحة',tgt:'7 من 10',unit:'من 10',max:10},{n:'الارتفاع المناسب',tgt:'7 من 10',unit:'من 10',max:10},{n:'بدون تردد',tgt:'8 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة تطير بعيداً',color:'#f5c842',actions:[{i:'🦶',t:'أصابع القدم <strong>تحت الكرة برفق</strong> — مو ضربة قوية'},{i:'💪',t:'الثقة أهم شيء — قرر ونفّذ بدون تردد'}]}],
+   video:{title:'Learn how to do the Panenka Penalty shot',channel:'YouTube',url:'https://www.youtube.com/watch?v=gebswLkcdek'},
+   tip:'💡 الـ Panenka = جرأة + ثقة + توقيت مثالي'},
+  {id:'t23',name:'الـ Rabona',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>الفكرة:</strong> رجلك الضاربة تتقاطع خلف رجل الارتكاز لتضرب الكرة'},{t:'<strong>التنفيذ:</strong> رجل الارتكاز بجانب الكرة — الرجل الضاربة تمر من الخلف'},{t:'<strong>الاستخدام:</strong> لما الكرة على جانب قدمك الضعيفة وما عندك وقت تدور'},{t:'<strong>التدريب:</strong> ابدأ ببطء شديد — الحركة غير طبيعية تحتاج تكراراً'},{t:'<strong>تحذير:</strong> مهارة صعبة — أتقن الأساسيات أولاً'}],
+   master:[{t:'تنفذها بدون تعثّر'},{t:'الكرة تذهب بالاتجاه المطلوب'},{t:'5 من 10 ناجحة'}],
+   tests:[{n:'Rabona ناجحة',tgt:'5 من 10',unit:'من 10',max:10},{n:'بدون تعثّر',tgt:'6 من 10',unit:'من 10',max:10},{n:'دقة الاتجاه',tgt:'5 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'تتعثّر',color:'#ce93d8',actions:[{i:'🐢',t:'<strong>أبطئ جداً</strong> — افهم الحركة بدون كرة أولاً'},{i:'🔄',t:'كرر 50 مرة بدون كرة — ثم أضف الكرة'}]}],
+   video:{title:"LEARN HOW TO RABONA | Learn Basic Football Skills",channel:'YouTube',url:'https://www.youtube.com/watch?v=Zfxq6xLTztw'},
+   tip:'💡 الـ Rabona = إبداع نادر — أتقنها وستُذكر بها'},
+  {id:'t24',name:'اللمسة الأولى (كل الأنواع)',emoji:'⚽',isNew:true,
+   how:[{t:'<strong>بالداخل:</strong> باطن القدم يستقبل الكرة — الأكثر استخداماً والأكثر دقة'},{t:'<strong>بالخارج:</strong> خارج القدم يستقبل ويوجه في نفس الحركة — للسرعة'},{t:'<strong>بالنعل:</strong> النعل فوق الكرة لتثبيتها فوراً — في المساحات الضيقة'},{t:'<strong>القاعدة:</strong> اللمسة الأولى تضع الكرة في المكان الذي تريد'},{t:'تمرين: ارمِ الكرة للجدار واستلمها بثلاث طرق بالتناوب — 20 مرة لكل طريقة'}],
+   master:[{t:'اللمسة الأولى تضع الكرة في المكان المثالي دائماً'},{t:'تختار الطريقة الصحيحة تلقائياً حسب الموقف'},{t:'8 من 10 لمسات نظيفة'}],
+   tests:[{n:'لمسة بالداخل',tgt:'8 من 10',unit:'من 10',max:10},{n:'لمسة بالخارج',tgt:'7 من 10',unit:'من 10',max:10},{n:'لمسة بالنعل',tgt:'7 من 10',unit:'من 10',max:10}],
+   fail:[{lvl:'الكرة ترتد بعيداً',color:'#448aff',actions:[{i:'⬅️',t:'<strong>اسحب القدم للخلف</strong> لحظة الاستلام — امتص الكرة'},{i:'🐢',t:'تمرن بكرة بطيئة أولاً'}]}],
+   video:{title:'5 Tips that will Improve your First Touch Quick!!',channel:'YouTube',url:'https://www.youtube.com/watch?v=yXvvPAop9jc'},
+   tip:'💡 اللمسة الأولى الجيدة = 0.5 ثانية إضافية دائماً'},
+  ]},
+  {id:'tact',label:'🟡 تكتيكي',color:'#f5c842',skills:[
+    {id:'ta1',name:'التمركز والوضعية',emoji:'🧠',
+     how:[{t:'<strong>لما الكرة عند فريقك:</strong> ابحث عن الفراغ بين خطوط الخصم'},{t:'<strong>لما الكرة عند الخصم:</strong> كن بين الخصم وبابك دائماً'},{t:'<strong>الوضعية الصحيحة:</strong> جسمك مفتوح بزاوية 45 درجة — ترى الكرة والملعب معاً'},{t:'شاهد مباراة وركّز على لاعب واحد فقط — وين يقف لما الكرة بعيدة؟'}],
+     master:[{t:'تعرف دائماً وين تقف حتى لما الكرة بعيدة'},{t:'جسمك دائماً بزاوية 45 درجة عند الاستلام'},{t:'لا تتفاجأ بأي موقف — تتوقعه قبل ما يحدث'}],
+     tests:[{n:'وضعية الاستلام',tgt:'8 من 10 صحيحة',unit:'من 10',max:10},{n:'إيجاد الفراغ',tgt:'7 من 10',unit:'من 10',max:10},{n:'التوقع المسبق',tgt:'6 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'لا تعرف وين تقف',color:'#f5c842',actions:[{i:'📺',t:'شاهد 10 دقائق يومياً — ركّز على وسط واحد فقط'},{i:'🧠',t:'قبل كل تمرين تصور 3 دقائق وين ستقف'}]}],
+     video:{title:'Soccer Basics - Positioning and Movement',channel:'YouTube',url:'https://www.youtube.com/watch?v=_dYy4QGXnns'},
+     tip:'💡 التمركز الصح = تستلم الكرة بحرية كل مرة'},
+    {id:'ta2',name:'الرادار والمسح البصري',emoji:'🧠',
+     how:[{t:'قبل كل استلام — التفت يمين ويسار مرتين سريعاً'},{t:'في كل التفاتة تبحث عن 3 أشياء: <strong>مكان الخصم + الزميل + المساحة</strong>'},{t:'تمرين: تمرر يمين — التفت — قرر — مرر يسار. 20 مرة'},{t:'شاهد أوديغارد وبيدري — راقب كيف يلتفتون قبل كل استلام'}],
+     master:[{t:'الالتفات يصير <strong>تلقائياً بدون تفكير</strong>'},{t:'تعرف وين ستمرر قبل ما تلمس الكرة'},{t:'8 من 10 تمريرات تقرر فيها قبل الاستلام'}],
+     tests:[{n:'الالتفات قبل الاستلام',tgt:'8 من 10',unit:'من 10',max:10},{n:'القرار قبل اللمسة',tgt:'7 من 10',unit:'من 10',max:10},{n:'تحديد المساحات',tgt:'6 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'تنسى تلتفت',color:'#f5c842',actions:[{i:'🗣️',t:'قل بصوت "يمين يسار" في كل تمريرة'},{i:'🐢',t:'أبطئ الإيقاع حتى يصير تلقائياً'}]}],
+     video:{title:'How To Boost Your Scanning Skills To Become The ULTIMATE PLAYMAKER',channel:'YouTube',url:'https://www.youtube.com/watch?v=vf0AkYAL6Ig'},
+     tip:'💡 أوديغارد يلتفت 3-4 مرات قبل كل استلام'},
+    {id:'ta3',name:'اتخاذ القرار',emoji:'🧠',
+     how:[{t:'<strong>قاعدة 3 ثواني:</strong> عندك 3 ثواني لاتخاذ القرار في الملعب'},{t:'<strong>الأولوية:</strong> تمرير بسيط > تمرير خطير > مراوغة'},{t:'شاهد مباريات واوقف الفيديو قبل تصرف اللاعب — وش ستفعل أنت؟'},{t:'بعد كل مباراة فكّر في 3 قرارات ممكن كانت أفضل'}],
+     master:[{t:'قراراتك في الملعب <strong>تصير صحيحة أغلب الوقت</strong>'},{t:'لا تتردد — تنفّذ القرار بثقة'},{t:'تتعلم من كل قرار خاطئ'}],
+     tests:[{n:'قرار صحيح',tgt:'7 من 10',unit:'من 10',max:10},{n:'سرعة القرار',tgt:'3 ثواني أو أقل',unit:'ثانية',max:5},{n:'تنفيذ القرار',tgt:'8 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'تتردد كثيراً',color:'#ff9800',actions:[{i:'✋',t:'<strong>أسهل قرار = الأصح</strong> — مرر للأقرب لما تتردد'},{i:'📺',t:'شاهد مباريات وتوقع القرار قبل اللاعب'}]}],
+     video:{title:'Learn to Make Quicker and BETTER Decisions in 5 Minutes',channel:'YouTube',url:'https://www.youtube.com/watch?v=9SRdHCzyU_M'},
+     tip:'💡 القرار الجيد يأتي من التجربة — العب أكثر'},
+    {id:'ta4',name:'الضغط والاسترداد',emoji:'🧠',
+     how:[{t:'<strong>متى تضغط:</strong> فقط لما فريقك متمركز + الخصم مضغوط + أنت قريب'},{t:'<strong>كيف تضغط:</strong> اقترب ببطء من الجانب — اجبره على قدمه الضعيفة'},{t:'<strong>بعد خسارة الكرة:</strong> أنت أول واحد يضغط'},{t:'تمرين: انطلق 3 أمتار (ضغط) — ارجع 3 أمتار (تراجع). 10 مرات'}],
+     master:[{t:'تعرف متى تضغط ومتى تتراجع'},{t:'الضغط من الجانب مو الأمام'},{t:'ترجع لمركزك في ثانيتين بعد خسارة الكرة'}],
+     tests:[{n:'توقيت الضغط',tgt:'7 من 10 صحيح',unit:'من 10',max:10},{n:'سرعة الاسترداد',tgt:'2 ثانية أو أقل',unit:'ثانية',max:5},{n:'قطع مسار التمرير',tgt:'6 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'تضغط في الوقت الخطأ',color:'#ff5252',actions:[{i:'🧘',t:'<strong>الصبر</strong> — اضغط فقط لما ترى الإشارة الصحيحة'},{i:'📺',t:'شاهد كانتي — كيف يختار وقت الضغط'}]}],
+     video:{title:'Learn to Press Properly',channel:'YouTube',url:'https://www.youtube.com/watch?v=280d4OYzSHI'},
+     tip:'💡 الضغط الخاطئ = تفتح مساحة للخصم'},
+    {id:'ta5',name:'قراءة التشكيلة',emoji:'🧠',
+     how:[{t:'<strong>أهم التشكيلات:</strong> 4-3-3 و 4-4-2 و 4-2-3-1'},{t:'<strong>4-3-3:</strong> وسط يغطي المنتصف ويدعم الأجنحة'},{t:'<strong>4-4-2:</strong> وسطان — واحد دفاعي وواحد هجومي'},{t:'شاهد مباراة وحدد التشكيلة خلال أول دقيقتين'},{t:'قبل كل مباراة اسأل المدرب: وش دوري بالضبط؟'}],
+     master:[{t:'تعرف دورك في أي تشكيلة خلال دقيقة'},{t:'تتكيّف مع تشكيلة الخصم تلقائياً'},{t:'تعرف وين تتمركز في كل مرحلة'}],
+     tests:[{n:'تحديد التشكيلة',tgt:'8 من 10 صحيح',unit:'من 10',max:10},{n:'فهم الدور',tgt:'7 من 10',unit:'من 10',max:10},{n:'التكيّف السريع',tgt:'2 دقيقة أو أقل',unit:'دقيقة',max:5}],
+     fail:[{lvl:'لا تفهم التشكيلات',color:'#f5c842',actions:[{i:'📺',t:'شاهد مقاطع تشرح التشكيلات'},{i:'🎮',t:'العب Football Manager — يعلّمك التشكيلات'}]}],
+     video:{title:"Every Football Formation Explained Like You're 10",channel:'YouTube',url:'https://www.youtube.com/watch?v=UBa6BZc8lvY'},
+     tip:'💡 اسأل مدربك: وش دوري بالضبط في هذه التشكيلة؟'},
+    {id:'ta6',name:'الانتقال هجوم ↔ دفاع',emoji:'🧠',
+     how:[{t:'<strong>من دفاع لهجوم:</strong> لما نسترد الكرة — انطلق فوراً للأمام'},{t:'<strong>من هجوم لدفاع:</strong> لما نخسر الكرة — ارجع فوراً وغطِّ المساحة الوسطى'},{t:'<strong>الانتقال السريع:</strong> أخطر لحظة للخصم وأخطر لحظة عليك'},{t:'تمرين: انطلق للأمام 5م — توقف — ارجع للخلف 5م. 8 مرات'}],
+     master:[{t:'تنتقل من هجوم لدفاع في <strong>ثانية واحدة</strong>'},{t:'أنت أول واحد يرجع بعد خسارة الكرة'},{t:'تستغل لحظة الاسترداد بانطلاقة للأمام'}],
+     tests:[{n:'سرعة الانتقال',tgt:'ثانية واحدة',unit:'ثانية',max:3},{n:'الانطلاق بعد الاسترداد',tgt:'8 انطلاقات',unit:'انطلاقة',max:12},{n:'التغطية بعد الخسارة',tgt:'7 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'تتأخر في الانتقال',color:'#ff5252',actions:[{i:'⚡',t:'<strong>الانتقال يبدأ في نفس لحظة</strong> خسارة أو استرداد الكرة'},{i:'🏃',t:'تمرن على الانتقال السريع 10 مرات كل جلسة'}]}],
+     video:{title:'Pro Level Transition Drill',channel:'YouTube',url:'https://www.youtube.com/watch?v=mMY7esDtKD8'},
+     tip:'💡 الفرق بين اللاعب الجيد والممتاز = سرعة الانتقال'},
+  ]},
+  {id:'phys',label:'🔴 بدني',color:'#ff5252',skills:[
+    {id:'p1',name:'السرعة والانطلاق',emoji:'🏃',
+     how:[{t:'<strong>وضعية الاستعداد:</strong> وزنك على أصابع قدميك — ركبتاك مثنيتان — جسمك مائل 45 درجة'},{t:'<strong>أول خطوتين:</strong> قصيرتان وقويتان — تبني السرعة تدريجياً'},{t:'<strong>التوقف الحاد:</strong> ركبتاك تنثنيان لامتصاص الحركة'},{t:'تمرين: 3 أمتار بأقصى سرعة + توقف حاد. استرح 10 ثواني. كرر 8 مرات'}],
+     master:[{t:'وصلت لمسافة 3 أمتار في <strong>ثانيتين أو أقل</strong>'},{t:'التوقف الحاد بدون تعثّر'},{t:'8 انطلاقات ناجحة متواصلة'}],
+     tests:[{n:'انطلاقات 3م',tgt:'8 في ثانيتين',unit:'انطلاقة',max:12},{n:'Sprint يمين يسار',tgt:'6 مرات',unit:'مرة',max:10},{n:'توقف حاد',tgt:'جسم ثابت تماماً',unit:'من 10',max:10}],
+     fail:[{lvl:'الانطلاق بطيء',color:'#ff5252',actions:[{i:'👣',t:'وزنك على <strong>أصابع القدمين</strong> — الكعب لا يلمس الأرض'},{i:'💪',t:'ذراعاك تتحركان قوياً — تعطيانك دفعة'}]}],
+     video:{title:'IMPROVE YOUR ACCELERATION (surprisingly easy!)',channel:'YouTube',url:'https://www.youtube.com/watch?v=-7N_qYX2wuU'},
+     tip:'💡 السرعة الأولى أهم من السرعة القصوى'},
+    {id:'p2',name:'القوة والثبات الجسدي',emoji:'🏃',
+     how:[{t:'<strong>حماية الكرة بالكرسي:</strong> ظهرك للكرسي — الكرة أمامك — ركبتاك مثنيتان — 15 ثانية'},{t:'<strong>Squat:</strong> 3 مجموعات × 15 تكرار — يقوي الفخذين'},{t:'<strong>Lunge:</strong> 3 مجموعات × 10 لكل رجل'},{t:'<strong>Wall Sit:</strong> 3 مجموعات × 30 ثانية'}],
+     master:[{t:'لما يدفعونك في الملعب — <strong>لا تطيح</strong>'},{t:'حماية الكرة 20 ثانية متواصلة'},{t:'تثبت جسمك في أي موقف'}],
+     tests:[{n:'حماية الكرة',tgt:'15 ثانية',unit:'ثانية',max:30},{n:'Squat',tgt:'15 تكرار',unit:'تكرار',max:25},{n:'Wall Sit',tgt:'30 ثانية',unit:'ثانية',max:60}],
+     fail:[{lvl:'تطيح لما يدفعونك',color:'#ff5252',actions:[{i:'⬇️',t:'<strong>انخفض أكثر</strong> — مركز ثقل منخفض = صعب تطيح'},{i:'🏋️',t:'Squat و Wall Sit يومياً'}]}],
+     video:{title:'Top 5 Soccer Exercises for Speed, Power, & Injury Prevention',channel:'YouTube',url:'https://www.youtube.com/watch?v=KizZBw-CHeY'},
+     tip:'💡 الثبات الجسدي = مركز ثقل منخفض + ركبتان مثنيتان دائماً'},
+    {id:'p3',name:'التحمل واللياقة',emoji:'🏃',
+     how:[{t:'<strong>Interval Running:</strong> ركض سريع دقيقة — مشي دقيقة. كرر 8 مرات'},{t:'<strong>تمرين الانتقالات:</strong> انطلق يمين 5م — ارجع — انطلق يسار. 10 مرات'},{t:'<strong>تمرين المربع:</strong> ركض حول مربع 3 دقائق بأقصى سرعة'},{t:'15 دقيقة لياقة في نهاية كل جلسة'}],
+     master:[{t:'تلعب 90 دقيقة بدون تعب شديد'},{t:'سرعتك في الدقيقة 80 مثل الدقيقة 10'},{t:'تتعافى سريعاً بين الجهود'}],
+     tests:[{n:'Interval Running',tgt:'8 مرات كاملة',unit:'مرة',max:12},{n:'تمرين الانتقالات',tgt:'10 مرات',unit:'مرة',max:15},{n:'تمرين المربع',tgt:'3 دقائق',unit:'دقيقة',max:5}],
+     fail:[{lvl:'تتعب بسرعة',color:'#ff5252',actions:[{i:'📈',t:'ابدأ ببطء وزد التدريج أسبوعياً'},{i:'💧',t:'اشرب ماء كافياً قبل وأثناء وبعد التمرين'}]}],
+     video:{title:'How to Increase Your Stamina | Fitness Training for Soccer Players',channel:'YouTube',url:'https://www.youtube.com/watch?v=Ln04yGXCyGA'},
+     tip:'💡 اللياقة تبنى تدريجياً — الاستمرارية أهم من الشدة'},
+    {id:'p4',name:'المرونة والوقاية',emoji:'🏃',
+     how:[{t:'<strong>قبل كل تمرين — إحماء ديناميكي (5 دق):</strong> قفز خفيف + تحريك المفاصل + جري خفيف'},{t:'<strong>بعد كل تمرين — إطالة ثابتة (10 دق):</strong> كل عضلة 30 ثانية'},{t:'<strong>أهم إطالات:</strong> الفخذ الأمامي + الخلفي + الساق + الورك'},{t:'لا تتجاهل أي ألم — توقف فوراً إذا أحسست بألم حاد'}],
+     master:[{t:'تحمي نفسك من الإصابات بالإحماء الصحيح'},{t:'مرونتك تتحسن شهرياً'},{t:'ركبتك تبقى سليمة طوال الموسم'}],
+     tests:[{n:'إحماء كامل',tgt:'5 دقائق كاملة',unit:'دقيقة',max:10},{n:'إطالة بعد التمرين',tgt:'10 دقائق كاملة',unit:'دقيقة',max:15},{n:'تمارين الركبة',tgt:'3 مجموعات يومياً',unit:'مجموعة',max:5}],
+     fail:[{lvl:'تتجاهل الإطالة',color:'#f5c842',actions:[{i:'⚠️',t:'<strong>الإطالة مو اختيارية</strong> — هي الفرق بين موسم كامل وإصابة'},{i:'⏰',t:'10 دقائق بعد كل تمرين — جزء من الروتين'}]}],
+     video:{title:'15 Minute Recovery Stretches for Footballers',channel:'YouTube',url:'https://www.youtube.com/watch?v=dOD0tOH6BCA'},
+     tip:'💡 أفضل علاج للإصابة = الوقاية منها'},
+  ]},
+  {id:'ment',label:'🟣 ذهني',color:'#ce93d8',skills:[
+    {id:'m1',name:'بناء الثقة',emoji:'🧠',
+     how:[{t:'<strong>الثقة تبنى بالدليل:</strong> اكتب كل أسبوع 5 أشياء تحسّنت فيها'},{t:'<strong>قبل كل مباراة:</strong> اقرأ ما كتبته — يذكّرك بقدراتك'},{t:'<strong>بعد كل مباراة:</strong> اكتب 3 أشياء سويتها صح — حتى لو خسرتم'},{t:'<strong>لا تقارن نفسك بالآخرين</strong> — قارن نفسك بنفسك الأسبوع الماضي'}],
+     master:[{t:'تنزل الملعب بدون خوف من الغلط'},{t:'لما تغلط ترجع تركيزك في ثوانٍ'},{t:'الناس اللي يشاهدون لا تؤثر عليك'}],
+     tests:[{n:'التعامل مع الغلط',tgt:'ترجع تركيزك في 5 ثواني',unit:'ثانية',max:15},{n:'الثقة في الاستلام',tgt:'8 من 10 بدون تردد',unit:'من 10',max:10},{n:'التواصل مع الفريق',tgt:'تتكلم كل دقيقتين',unit:'مرة',max:5}],
+     fail:[{lvl:'الخوف من الغلط',color:'#ce93d8',actions:[{i:'📝',t:'اكتب 5 أشياء تحسّنت فيها — الدليل يبني الثقة'},{i:'🎯',t:'ركّز على الجهد مو النتيجة'}]}],
+     video:{title:'How To Be EXTREMELY Confident In FOOTBALL',channel:'YouTube',url:'https://www.youtube.com/watch?v=vngS_syKhl8'},
+     tip:'💡 الثقة مو شعور — هي قرار تتخذه كل يوم'},
+    {id:'m2',name:'الهدوء تحت الضغط',emoji:'🧠',
+     how:[{t:'<strong>تنفس 4-2-6:</strong> شهيق 4 ثواني — احبس 2 — زفير 6. كرر 5 مرات قبل المباراة'},{t:'<strong>جملة التركيز:</strong> اختر جملة تقولها لما تتوتر — مثل "هنا والآن"'},{t:'<strong>الروتين قبل المباراة:</strong> نفس الخطوات كل مرة — يهدئ الجهاز العصبي'},{t:'الأدرينالين = طاقة — قل لنفسك "هذا يعني أنني جاهز"'}],
+     master:[{t:'تنزل الملعب هادئاً حتى في المباريات الكبيرة'},{t:'لما يضغطون عليك — قراراتك تبقى صحيحة'},{t:'التوتر يتحوّل لطاقة إيجابية'}],
+     tests:[{n:'هدوء قبل المباراة',tgt:'تنفس 5 مرات كاملة',unit:'مرة',max:10},{n:'تحت ضغط التمرين',tgt:'7 من 10 صحيح',unit:'من 10',max:10},{n:'الاسترداد بعد الغلط',tgt:'5 ثواني',unit:'ثانية',max:15}],
+     fail:[{lvl:'التوتر يؤثر على أدائك',color:'#ce93d8',actions:[{i:'🌬️',t:'<strong>تنفس 4-2-6</strong> — يهدئ الجهاز العصبي فعلياً'},{i:'🎯',t:'ركّز على شيء واحد فقط — يوقف الأفكار السلبية'}]}],
+     video:{title:'How to STAY CALM under pressure in football',channel:'YouTube',url:'https://www.youtube.com/watch?v=F0rikIToY48'},
+     tip:'💡 الأبطال لا يفقدون الخوف — يتعلمون التحرك رغمه'},
+    {id:'m3',name:'التصور الذهني',emoji:'🧠',
+     how:[{t:'<strong>قبل النوم — 5 دقائق:</strong> اجلس بهدوء وأغمض عينيك'},{t:'تخيّل نفسك في الملعب — بالتفاصيل الكاملة'},{t:'تخيّل 3 مواقف مختلفة وكيف تتصرف فيها بشكل مثالي'},{t:'<strong>قبل المباراة:</strong> 3 دقائق تصور — تخيّل أداءك الجيد'}],
+     master:[{t:'التصور يصير <strong>تلقائياً وواضحاً</strong>'},{t:'ما تعلمته في التصور يظهر في الملعب'},{t:'5 دقائق تصور يومياً بدون انقطاع'}],
+     tests:[{n:'وضوح التصور',tgt:'3 سيناريوهات واضحة',unit:'سيناريو',max:5},{n:'الاستمرارية',tgt:'7 أيام متواصلة',unit:'يوم',max:7},{n:'الانعكاس في الملعب',tgt:'سيناريو واحد تطبّقه',unit:'سيناريو',max:3}],
+     fail:[{lvl:'لا تقدر تتصور بوضوح',color:'#ce93d8',actions:[{i:'🌙',t:'ابدأ قبل النوم مباشرة'},{i:'🐢',t:'ابدأ بتصور بسيط — مكان واحد + موقف واحد'}]}],
+     video:{title:'5-Minute Football Visualization: Elevate Your Game',channel:'YouTube',url:'https://www.youtube.com/watch?v=_AsB_PAc91w'},
+     tip:'💡 التصور الذهني يبني نفس المسارات العصبية مثل التمرين الفعلي'},
+    {id:'m4',name:'عقلية النمو والقيادة',emoji:'🧠',
+     how:[{t:'<strong>عقلية النمو:</strong> كل غلطة = درس — قل "ما تعلمت من هذا؟"'},{t:'<strong>بعد كل مباراة:</strong> اكتب 3 نقاط إيجابية + نقطة واحدة للتحسين'},{t:'<strong>القيادة:</strong> تكلم مع زملائك في الملعب — "معك" "وراك" "مساحة"'},{t:'<strong>دعم الزملاء:</strong> شجّع زميلك لما يغلط — يرفع أداء الفريق'}],
+     master:[{t:'الغلط لا يوقفك — يعلّمك'},{t:'أنت مصدر طاقة إيجابية للفريق'},{t:'تتعلم شيئاً جديداً كل أسبوع'}],
+     tests:[{n:'التعامل مع الغلط',tgt:'تتعلم من كل غلطة',unit:'من 10',max:10},{n:'التواصل في الملعب',tgt:'10 مرات في المباراة',unit:'مرة',max:15},{n:'التعلم الأسبوعي',tgt:'شيء واحد جديد',unit:'شيء',max:3}],
+     fail:[{lvl:'الغلط يحبطك',color:'#ce93d8',actions:[{i:'📝',t:'اكتب 3 أشياء سويتها صح بعد كل مباراة'},{i:'💬',t:'تكلم مع زميل تثق به'}]}],
+     video:{title:'The Key To Improving As A Football Player!',channel:'YouTube',url:'https://www.youtube.com/watch?v=DvSgUwtxxRA'},
+     tip:'💡 القائد مو أقوى لاعب — هو الأكثر تأثيراً إيجابياً على الفريق'},
+  ]},
+  {id:'life',label:'🟢 حياة',color:'#69f0ae',skills:[
+    {id:'l1',name:'التغذية قبل وبعد المباراة',emoji:'🥗',
+     how:[{t:'<strong>قبل المباراة بـ3 ساعات:</strong> وجبة كربوهيدرات معتدلة — أرز أو مكرونة + بروتين خفيف'},{t:'<strong>قبل ساعة:</strong> موزة أو تمر + ماء — طاقة سريعة'},{t:'<strong>خلال المباراة:</strong> ماء كل 15 دقيقة — لا تنتظر حتى تعطش'},{t:'<strong>بعد المباراة:</strong> بروتين + كربوهيدرات خلال 30 دقيقة — التعافي يبدأ الآن'},{t:'تجنب الأكل الثقيل أو الدهني قبل المباراة'}],
+     master:[{t:'لا تشعر بثقل أو نعاس أثناء المباراة'},{t:'طاقتك ثابتة من البداية للنهاية'},{t:'تتعافى أسرع بعد المباريات'}],
+     tests:[{n:'وجبة قبل المباراة صحيحة',tgt:'3 أيام متواصلة',unit:'يوم',max:7},{n:'شرب الماء خلال المباراة',tgt:'كل 15 دقيقة',unit:'من 10',max:10},{n:'وجبة بعد المباراة',tgt:'30 دقيقة أو أقل',unit:'دقيقة',max:60}],
+     fail:[{lvl:'تشعر بثقل أثناء اللعب',color:'#69f0ae',actions:[{i:'⏰',t:'الوجبة قبل <strong>3 ساعات على الأقل</strong> — مو قبل ساعة'},{i:'🚫',t:'تجنب الدهون والأكل الثقيل يوم المباراة'}]}],
+     video:{title:'MATCH-DAY NUTRITION For Football | What To Eat Pre-/Mid-/Post-Game',channel:'YouTube',url:'https://www.youtube.com/watch?v=uqTeu81i4I8'},
+     tip:'💡 الجسم المتغذي صح = أداء أفضل بـ 15-20%'},
+    {id:'l2',name:'النوم وأثره على الأداء',emoji:'😴',
+     how:[{t:'<strong>الهدف:</strong> 8-9 ساعات نوم يومياً — المحترفون يعتبرونه تدريباً'},{t:'<strong>قبل النوم:</strong> لا شاشات ساعة قبل النوم — يؤثر على جودة النوم'},{t:'<strong>وقت النوم:</strong> ثابت كل يوم — الجسم يحب الروتين'},{t:'<strong>ليلة المباراة:</strong> نم مبكراً — النوم يثبّت ما تعلمته في التدريب'},{t:'قيلولة 20 دقيقة بعد الظهر تعوّض إذا ما نمت كافياً'}],
+     master:[{t:'تستيقظ بطاقة بدون منبه'},{t:'أداؤك في التدريب الصباحي مثالي'},{t:'تعافيك بعد المباريات أسرع'}],
+     tests:[{n:'ساعات النوم',tgt:'8 ساعات يومياً',unit:'ساعة',max:10},{n:'وقت نوم ثابت',tgt:'7 أيام متواصلة',unit:'يوم',max:7},{n:'بدون شاشات قبل النوم',tgt:'ساعة كاملة',unit:'دقيقة',max:60}],
+     fail:[{lvl:'تنام أقل من 7 ساعات',color:'#69f0ae',actions:[{i:'📵',t:'ضع الجوال بعيداً <strong>ساعة قبل النوم</strong>'},{i:'⏰',t:'حدد وقت نوم ثابت وألزم نفسه 21 يوماً'}]}],
+     video:{title:'How Elite Athletes ACTUALLY Sleep',channel:'YouTube',url:'https://www.youtube.com/watch?v=1uT4ldxU6l8'},
+     tip:'💡 كريستيانو رونالدو ينام 10 ساعات يومياً — النوم تدريب'},
+    {id:'l3',name:'الإحماء الصحيح',emoji:'🔥',
+     how:[{t:'<strong>5-10 دقائق قبل أي تمرين أو مباراة — إلزامي بدون استثناء</strong>'},{t:'<strong>جري خفيف:</strong> دقيقتان — يرفع درجة حرارة الجسم'},{t:'<strong>تحريك المفاصل:</strong> الركبة + الكاحل + الورك — دوائر بطيئة'},{t:'<strong>إطالة ديناميكية:</strong> الفخذ الأمامي + الخلفي + الجانبي'},{t:'<strong>تسريع تدريجي:</strong> مشي → هرولة → ركض سريع'}],
+     master:[{t:'الإحماء يصير عادة تلقائية'},{t:'جسمك جاهز فوراً لأول لمسة بكرة'},{t:'لا إصابات بسبب العضلات الباردة'}],
+     tests:[{n:'إحماء كامل قبل التمرين',tgt:'10 دقائق كاملة',unit:'دقيقة',max:15},{n:'تحريك كل المفاصل',tgt:'كل المفاصل',unit:'من 5',max:5},{n:'الاستمرارية',tgt:'7 أيام متواصلة',unit:'يوم',max:7}],
+     fail:[{lvl:'تتخطى الإحماء',color:'#ff5252',actions:[{i:'⚠️',t:'الإحماء يقلل الإصابات بـ50% — <strong>مو اختياري</strong>'},{i:'⏱️',t:'حتى لو عندك وقت ضيق — 5 دقائق كافية'}]}],
+     video:{title:'Simple Dynamic Warm-Up (10 Exercises)',channel:'YouTube',url:'https://www.youtube.com/watch?v=xf1oAmqugkk'},
+     tip:'💡 الإحماء = تأمين لجسمك + أداء أفضل من أول دقيقة'},
+    {id:'l4',name:'التبريد والتعافي',emoji:'❄️',
+     how:[{t:'<strong>10 دقائق بعد كل تمرين أو مباراة — لا تتخطاه</strong>'},{t:'<strong>جري خفيف جداً:</strong> دقيقتان — ينزل نبض القلب تدريجياً'},{t:'<strong>إطالة ثابتة:</strong> كل عضلة 30 ثانية — الفخذ + الساق + الورك'},{t:'<strong>الماء:</strong> اشرب فور انتهاء التمرين'},{t:'<strong>التدليك الخفيف:</strong> للعضلات المتعبة — يسرّع التعافي'}],
+     master:[{t:'ما تحس بألم عضلي شديد في اليوم التالي'},{t:'تتعافى بسرعة للتمرين القادم'},{t:'التبريد جزء ثابت من روتينك'}],
+     tests:[{n:'تبريد كامل بعد التمرين',tgt:'10 دقائق كاملة',unit:'دقيقة',max:15},{n:'إطالة كل العضلات',tgt:'كل العضلات الرئيسية',unit:'من 5',max:5},{n:'الاستمرارية',tgt:'7 أيام',unit:'يوم',max:7}],
+     fail:[{lvl:'تتجاهل التبريد',color:'#f5c842',actions:[{i:'😴',t:'الجسم المتعب يحتاج تبريداً — <strong>بدونه ستتألم أكثر غداً</strong>'},{i:'⏰',t:'10 دقائق فقط — تفرق كثيراً في التعافي'}]}],
+     video:{title:'15 Minute Recovery Stretches for Footballers',channel:'YouTube',url:'https://www.youtube.com/watch?v=dOD0tOH6BCA'},
+     tip:'💡 التبريد = استثمار في تمرين الغد'},
+    {id:'l5',name:'التحضير للبطولة',emoji:'🏆',
+     how:[{t:'<strong>يوم قبل البطولة:</strong> تمرين خفيف جداً أو راحة كاملة — لا تجهد نفسك'},{t:'<strong>الليلة السابقة:</strong> نم مبكراً — 9 ساعات على الأقل'},{t:'<strong>وجبة يوم البطولة:</strong> كربوهيدرات + بروتين خفيف قبل 3 ساعات'},{t:'<strong>في البطولة:</strong> ماء دائماً — لا تنتظر العطش'},{t:'<strong>الذهني:</strong> روتينك المعتاد — لا تغير أي شيء يوم البطولة'}],
+     master:[{t:'تدخل البطولة بجسم وذهن مستعدين 100%'},{t:'أداؤك في المباراة الأولى مثل الأخيرة'},{t:'الضغط لا يؤثر على قراراتك'}],
+     tests:[{n:'نوم ليلة البطولة',tgt:'9 ساعات',unit:'ساعة',max:10},{n:'وجبة صحيحة',tgt:'3 ساعات قبل',unit:'ساعة',max:5},{n:'الهدوء في البطولة',tgt:'7 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'تدخل البطولة متعباً',color:'#ff9800',actions:[{i:'😴',t:'<strong>الراحة يوم قبل</strong> — الجسم يحتاج يشحن'},{i:'🥗',t:'لا تجرب أكل جديد يوم البطولة — أكلك المعتاد'}]}],
+     video:{title:'How to prepare for a match: pro player shares secrets',channel:'YouTube',url:'https://www.youtube.com/watch?v=7jF2y09wMR8'},
+     tip:'💡 الاستعداد الصح يبدأ يومين قبل البطولة مو في صباحها'},
+    {id:'l6',name:'الحذاء المناسب',emoji:'👟',
+     how:[{t:'<strong>أرض عشب طبيعي:</strong> Firm Ground (FG) — المسامير الطويلة المثبّتة'},{t:'<strong>أرض صناعية:</strong> Artificial Ground (AG) — مسامير أقصر وأكثر'},{t:'<strong>أرض ترابية/إسفلتية:</strong> Indoor/Flat — نعل مسطح بدون مسامير'},{t:'<strong>المقاس:</strong> نص مقاس أكبر من مقاسك العادي — القدم تتمدد أثناء اللعب'},{t:'لا تلعب بحذاء جديد في مباراة مهمة — لبّسه تدريباً أولاً'}],
+     master:[{t:'تختار الحذاء الصح لكل أرض'},{t:'لا تزلق ولا تتعثّر بسبب الحذاء'},{t:'الحذاء مريح طوال المباراة'}],
+     tests:[{n:'اختيار الحذاء الصحيح',tgt:'صحيح لكل أرض',unit:'من 3',max:3},{n:'راحة الحذاء',tgt:'90 دقيقة مريح',unit:'من 10',max:10},{n:'تكييف الحذاء الجديد',tgt:'3 تدريبات قبل المباراة',unit:'تدريب',max:5}],
+     fail:[{lvl:'الحذاء يسبب ألماً',color:'#69f0ae',actions:[{i:'📏',t:'جرب المقاس نص أكبر — القدم تتمدد أثناء اللعب'},{i:'⏰',t:'لبّس الحذاء الجديد 3 تدريبات قبل ما تلعب فيه مباراة'}]}],
+     video:{title:"DON'T buy new boots BEFORE you've watched this!",channel:'Unisport',url:'https://www.youtube.com/watch?v=EBboHbXz9JM'},
+     tip:'💡 الحذاء الخاطئ = إصابة محتملة + أداء أقل'},
+    {id:'l7',name:'الروتين اليومي',emoji:'📅',
+     how:[{t:'<strong>الصباح:</strong> إطالة خفيفة 5 دقائق — تنشيط الجسم بعد النوم'},{t:'<strong>التدريب:</strong> إحماء → تدريب → تبريد — هذا الترتيب دائماً'},{t:'<strong>التغذية:</strong> 3 وجبات منتظمة + وجبتان خفيفتان'},{t:'<strong>المساء:</strong> تصور ذهني 5 دقائق + مشاهدة مقطع تعليمي'},{t:'<strong>النوم:</strong> نفس الوقت كل يوم — الجسم يحب الروتين'}],
+     master:[{t:'روتينك يصير تلقائياً بدون تفكير'},{t:'تحس بالفرق لما تكسر الروتين'},{t:'21 يوم متواصل'}],
+     tests:[{n:'الالتزام بالروتين',tgt:'21 يوم متواصل',unit:'يوم',max:30},{n:'وقت نوم ثابت',tgt:'نفس الوقت يومياً',unit:'من 7',max:7},{n:'تصور ذهني يومي',tgt:'5 دقائق يومياً',unit:'دقيقة',max:10}],
+     fail:[{lvl:'ما تلتزم بالروتين',color:'#69f0ae',actions:[{i:'📱',t:'حدد تنبيهات في جوالك لكل خطوة'},{i:'📝',t:'اكتب روتينك وعلّقه في غرفتك'}]}],
+     video:{title:'this DAILY ROUTINE will make you a PRO footballer',channel:'YouTube',url:'https://www.youtube.com/watch?v=dfwKZrGXb_s'},
+     tip:'💡 الروتين المنتظم = تطور مستمر بدون جهد إضافي'},
+    {id:'l8',name:'التوازن الدراسي والرياضي',emoji:'📚',
+     how:[{t:'<strong>الأولويات:</strong> الدراسة أولاً ← الرياضة ثانياً — الدراسة هي الخطة B'},{t:'<strong>إدارة الوقت:</strong> حدد أوقات ثابتة للتدريب لا تتعارض مع الدراسة'},{t:'<strong>قبل الامتحانات:</strong> قلّل التدريب — لا تتوقف كلياً — 30 دقيقة تكفي'},{t:'<strong>بعد الامتحانات:</strong> عوّض بتدريب مكثف'},{t:'التوازن يصنع لاعباً ذكياً ومتعلماً'}],
+     master:[{t:'نتائجك الدراسية لا تتأثر بالتدريب'},{t:'تدير وقتك بكفاءة'},{t:'لا تضحي بأحدهما على حساب الآخر'}],
+     tests:[{n:'أيام تدريب منتظمة',tgt:'4 أيام أسبوعياً',unit:'يوم',max:7},{n:'التزام دراسي',tgt:'لا رسوب',unit:'من 5',max:5},{n:'إدارة الوقت',tgt:'7 من 10',unit:'من 10',max:10}],
+     fail:[{lvl:'التدريب يأثر على دراستك',color:'#69f0ae',actions:[{i:'📅',t:'حدد جدولاً واضحاً — الدراسة أولاً'},{i:'⏱️',t:'30 دقيقة تدريب مركّز = ساعتين تدريب مشتّت'}]}],
+     video:{title:'How to Manage Football and School | Tips for Student-Athletes',channel:'YouTube',url:'https://www.youtube.com/watch?v=aYNAR1iIf08'},
+     tip:'💡 المحترفون الأذكياء يتعلمون باستمرار — داخل وخارج الملعب'},
+    {id:'l9',name:'Pre & Post Match Routine',emoji:'⏰',
+     how:[{t:'<strong>48 ساعة قبل:</strong> نوم كافٍ + تغذية جيدة + تمرين خفيف'},{t:'<strong>24 ساعة قبل:</strong> راحة شبه كاملة + تصور ذهني + وجبة كربوهيدرات'},{t:'<strong>3 ساعات قبل:</strong> وجبة رئيسية خفيفة + ماء'},{t:'<strong>بعد المباراة مباشرة:</strong> تبريد + بروتين + ماء'},{t:'<strong>24 ساعة بعد:</strong> تعافٍ نشط (مشي خفيف + إطالة) + مراجعة أدائك'}],
+     master:[{t:'كل مرحلة من الـ48 ساعة واضحة في ذهنك'},{t:'أداؤك في بداية المباراة مثالي'},{t:'تعافيك بعد المباراة سريع'}],
+     tests:[{n:'الروتين 48 ساعة قبل',tgt:'كل الخطوات',unit:'من 5',max:5},{n:'التعافي 24 ساعة بعد',tgt:'كل الخطوات',unit:'من 5',max:5},{n:'الاستمرارية',tgt:'3 مباريات متواصلة',unit:'مباراة',max:5}],
+     fail:[{lvl:'ما عندك روتين',color:'#69f0ae',actions:[{i:'📝',t:'اكتب الـ routine بالتفصيل وطبّقه في المباراة القادمة'},{i:'🔄',t:'ابدأ بخطوتين فقط — ثم أضف تدريجياً'}]}],
+     video:{title:'Day in the Life of a pro footballer: Erling Haaland',channel:'YouTube',url:'https://www.youtube.com/watch?v=XK9WVRErnBQ'},
+     tip:'💡 الروتين الثابت = ثقة عالية يوم المباراة'},
+  ]},
+  {id:'dev',label:'⚙️ تطوير',color:'#ffd54f',skills:[
+    {id:'d1',name:'تحليل مباراتك بنفسك',emoji:'🎥',
+     how:[{t:'<strong>صوّر نفسك:</strong> اطلب من أحد يصوّرك أثناء اللعب — حتى بجوال'},{t:'<strong>شاهد بعينين:</strong> عين على حركة جسمك + عين على قراراتك'},{t:'<strong>اسأل 3 أسئلة:</strong> وين كنت صح؟ وين كنت غلط؟ وش أغير؟'},{t:'<strong>لا تنتقد فقط:</strong> لاحظ ما سويته صح واحتفظ فيه'},{t:'5 دقائق مشاهدة بعد كل مباراة = تطور أسرع من 30 دقيقة تمرين'}],
+     master:[{t:'تحدد أخطاءك قبل ما يقولها لك أحد'},{t:'أخطاؤك تتقلص شهراً بعد شهر'},{t:'تعرف نقاط قوتك بالضبط'}],
+     tests:[{n:'تحليل مباراة كاملة',tgt:'3 نقاط صح + 2 للتحسين',unit:'نقطة',max:5},{n:'الاستمرارية',tgt:'كل مباراة',unit:'مباراة',max:5},{n:'تطبيق التحليل',tgt:'تحسّن واحد في المباراة التالية',unit:'تحسّن',max:3}],
+     fail:[{lvl:'ما تقدر تحلل نفسك',color:'#ffd54f',actions:[{i:'❓',t:'ابدأ بسؤال واحد فقط: "وش سويته صح اليوم؟"'},{i:'📹',t:'شاهد نفسك وأنت بعيد عن الكرة — هذا الأهم'}]}],
+     video:{title:'How to play as a Center Midfielder - Movement and Positioning',channel:'YouTube',url:'https://www.youtube.com/watch?v=rsMJJCnJ3Rc'},
+     tip:'💡 اللاعب الذي يحلل نفسه يتطور ضعف من لا يفعل'},
+    {id:'d2',name:'لاعب مرجعي (Benchmark)',emoji:'🎯',
+     how:[{t:'<strong>اختر لاعباً:</strong> يلعب في نفس مركزك — ليس بالضرورة الأشهر'},{t:'<strong>شاهد بتركيز:</strong> فقط على حركاته بدون الكرة — وين يقف؟ كيف يتحرك؟'},{t:'<strong>حدد 3 أشياء:</strong> تريد تتعلمها منه هذا الشهر فقط'},{t:'<strong>طبّق في التدريب:</strong> جرّب ما تعلمته في أول تدريب بعد المشاهدة'},{t:'غيّر اللاعب المرجعي كل 3 أشهر — تعلّم من أكثر من أسلوب'}],
+     master:[{t:'تعرف بالضبط ما تريد تتعلمه من كل لاعب'},{t:'أسلوبك يتطور ويتشكّل شهراً بعد شهر'},{t:'ميزة واحدة جديدة كل 3 أشهر'}],
+     tests:[{n:'لاعب مرجعي محدد',tgt:'لاعب واحد هذا الشهر',unit:'لاعب',max:3},{n:'تحليل حركاته',tgt:'3 أشياء تتعلمها',unit:'شيء',max:5},{n:'تطبيق في التدريب',tgt:'شيء واحد مطبّق',unit:'شيء',max:3}],
+     fail:[{lvl:'ما تعرف وش تراقب',color:'#ffd54f',actions:[{i:'🎯',t:'ركّز على حركة <strong>بدون الكرة فقط</strong> — أين يقف قبل الاستلام'},{i:'📝',t:'اكتب 3 أشياء لاحظتها — الكتابة تثبّت التعلم'}]}],
+     video:{title:'The Key To Improving As A Football Player!',channel:'YouTube',url:'https://www.youtube.com/watch?v=DvSgUwtxxRA'},
+     tip:'💡 Messi درس Ronaldinho، Ronaldo درس Zidane — التعلم من الأفضل سر الأفضل'},
+    {id:'d3',name:'تتبع إحصائياتك',emoji:'📊',
+     how:[{t:'<strong>سجّل بعد كل مباراة:</strong> عدد التمريرات الصحيحة + الغلط + التسديدات + المراوغات'},{t:'<strong>اسأل نفسك:</strong> هل تحسّنت عن المباراة السابقة في شيء واحد؟'},{t:'<strong>لا تقيّم بالنتيجة:</strong> فريقك قد يخسر لكن أداؤك ممتاز'},{t:'<strong>الهدف الشهري:</strong> تحسين إحصائية واحدة — مثل: تمريرات صحيحة من 60% لـ70%'},{t:'ملاحظة: الإحصائيات دليل — مو هدف في حد ذاتها'}],
+     master:[{t:'ترى تطورك الحقيقي بالأرقام'},{t:'تعرف بالضبط وين تحتاج تتحسن'},{t:'تحسّن ملحوظ في إحصائية واحدة كل شهر'}],
+     tests:[{n:'تسجيل إحصائيات',tgt:'كل مباراة',unit:'مباراة',max:5},{n:'تحليل التحسّن',tgt:'شهرياً',unit:'شهر',max:3},{n:'هدف إحصائي محقق',tgt:'إحصائية واحدة تحسّنت',unit:'إحصائية',max:3}],
+     fail:[{lvl:'ما تعرف كيف تتابع',color:'#ffd54f',actions:[{i:'📱',t:'ابدأ بتسجيل شيء واحد فقط — تمريرات صحيحة مقابل غلط'},{i:'📝',t:'ملاحظة بسيطة في جوالك بعد كل مباراة'}]}],
+     video:{title:'This AI Tool Will Change How We Track Football Data',channel:'YouTube',url:'https://www.youtube.com/watch?v=3PnR9gR_5mM'},
+     tip:'💡 ما يُقاس يتحسّن — ما لا يُقاس يبقى كما هو'},
+    {id:'d4',name:'خطة تطوير 6 أشهر',emoji:'🗺️',
+     how:[{t:'<strong>الشهر 1-2:</strong> ركّز على نقطتي ضعف رئيسيتين فقط — لا تشتّت نفسك'},{t:'<strong>الشهر 3-4:</strong> أضف نقطتين جديدتين + حافظ على ما تعلمته'},{t:'<strong>الشهر 5-6:</strong> ادمج كل شيء في لعبتك الطبيعية'},{t:'<strong>مراجعة شهرية:</strong> وين أنا؟ هل تحسّنت؟ وش أغير؟'},{t:'<strong>اكتبها:</strong> الخطة المكتوبة أقوى بـ10 مرات من الذهنية'}],
+     master:[{t:'عندك خطة واضحة مكتوبة'},{t:'كل أسبوع تعرف بالضبط وش ستتمرن عليه'},{t:'في نهاية 6 أشهر أداؤك تغيّر بشكل ملحوظ'}],
+     tests:[{n:'خطة 6 أشهر مكتوبة',tgt:'خطة كاملة',unit:'خطة',max:1},{n:'مراجعة شهرية',tgt:'كل شهر',unit:'شهر',max:6},{n:'تطبيق الخطة',tgt:'80% أو أكثر',unit:'%',max:100}],
+     fail:[{lvl:'ما تلتزم بالخطة',color:'#ffd54f',actions:[{i:'✂️',t:'<strong>بسّط الخطة</strong> — هدف واحد للشهر فقط'},{i:'👥',t:'شارك خطتك مع صديق — المساءلة تزيد الالتزام'}]}],
+     video:{title:'How to train football alone (and still improve FAST)',channel:'YouTube',url:'https://www.youtube.com/watch?v=OUjgfVORsfA'},
+     tip:'💡 هدف بدون خطة = أمنية — هدف بخطة = إنجاز'},
+  ]},
+];
+
+let curMain=0,curSub=0,curSec=0;
+const scores={},submitted={};
+
+// Initialize state
+DATA.forEach(cat=>{
+  scores[cat.id]={};submitted[cat.id]={};
+  cat.skills.forEach(sk=>{
+    scores[cat.id][sk.id]={};submitted[cat.id][sk.id]=false;
+    sk.tests.forEach((_,i)=>scores[cat.id][sk.id][i]='');
+  });
+});
+
+// Load saved data from localStorage
+function loadSaved(){
+  try{
+    const saved=localStorage.getItem('playerGuideData');
+    if(saved){
+      const data=JSON.parse(saved);
+      if(data.scores) Object.keys(data.scores).forEach(catId=>{
+        if(scores[catId]) Object.keys(data.scores[catId]).forEach(skId=>{
+          if(scores[catId][skId]) Object.assign(scores[catId][skId],data.scores[catId][skId]);
+        });
+      });
+      if(data.submitted) Object.keys(data.submitted).forEach(catId=>{
+        if(submitted[catId]) Object.assign(submitted[catId],data.submitted[catId]);
+      });
+    }
+  }catch(e){}
+}
+
+function saveData(){
+  try{
+    localStorage.setItem('playerGuideData',JSON.stringify({scores,submitted,savedAt:new Date().toISOString()}));
+  }catch(e){}
+}
+
+function clearAllData(){
+  if(confirm('هل تريد حذف كل النتائج المحفوظة؟')){
+    localStorage.removeItem('playerGuideData');
+    DATA.forEach(cat=>{
+      cat.skills.forEach(sk=>{
+        submitted[cat.id][sk.id]=false;
+        sk.tests.forEach((_,i)=>scores[cat.id][sk.id][i]='');
+      });
+    });
+    renderContent();
+    showToast('تم حذف البيانات');
+  }
+}
+
+function showToast(msg){
+  const t=document.createElement('div');
+  t.style.cssText='position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#1a1a32;border:1px solid #f5c842;color:#f5c842;padding:8px 18px;border-radius:20px;font-size:12px;font-weight:700;z-index:9999;font-family:Tajawal,sans-serif;direction:rtl;';
+  t.textContent=msg;
+  document.body.appendChild(t);
+  setTimeout(()=>t.remove(),2000);
+}
+
+function getSavedDate(){
+  try{
+    const saved=localStorage.getItem('playerGuideData');
+    if(saved){const d=JSON.parse(saved);return d.savedAt?new Date(d.savedAt).toLocaleDateString('ar'):null;}
+  }catch(e){}return null;
+}
+
+loadSaved();
+
+function getGrade(v,max){
+  const p=v/max;
+  if(p>=0.85)return{l:'A',c:'#00c853',b:'rgba(0,200,83,0.12)'};
+  if(p>=0.55)return{l:'B',c:'#f5c842',b:'rgba(245,200,66,0.12)'};
+  return{l:'C',c:'#ff5252',b:'rgba(255,82,82,0.12)'};
+}
+function circleSVG(v,max,color,size=50){
+  const p=Math.min(v/max,1),r=(size-8)/2,c=2*Math.PI*r,dash=c*p;
+  const g=v>0?getGrade(v,max):{l:'–',c:'#444'};
+  return`<div class="tcirc" style="width:${size}px;height:${size}px">
+    <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+      <circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="6"/>
+      <circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="${color}" stroke-width="6" stroke-dasharray="${dash} ${c}" stroke-linecap="round"/>
+    </svg>
+    <div class="tcirc-val" style="color:${g.c}">${g.l}</div>
+  </div>`;
+}
+
+function renderSubTabs(){
+  const cat=DATA[curMain];
+  document.getElementById('sub-tabs').innerHTML=cat.skills.map((sk,i)=>`
+    <button class="sub-tab ${i===curSub?'active':''}" onclick="setSub(${i})" style="${i===curSub?`border-color:${cat.color};background:${cat.color}18;color:${cat.color}`:''}">
+      ${sk.isNew?'<span style="font-size:8px;background:rgba(105,240,174,0.25);color:#69f0ae;padding:1px 4px;border-radius:3px;margin-left:3px">جديد</span>':''}${sk.emoji} ${sk.name}
+    </button>`).join('');
+}
+
+function renderContent(){
+  const cat=DATA[curMain];
+  const sk=cat.skills[curSub];
+  const color=cat.color;
+  const done=submitted[cat.id][sk.id];
+  let html='';
+  if(curSec===0){
+    html=`<div class="card">
+      <div class="card-title">
+        ${sk.isNew?'<span class="new-badge">✨ جديد</span>':''}
+        <span class="badge" style="background:${color}22;color:${color}">📋 كيف أسوي التمرين</span>
+      </div>
+      ${sk.how.map((s,i)=>`<div class="step"><div class="snum" style="background:${color}22;color:${color}">${i+1}</div><div class="stxt">${s.t}</div></div>`).join('')}
+      <div class="tip">${sk.tip}</div>
+      ${sk.video?`<a class="vlink" href="${sk.video.url}" target="_blank">
+        <div class="vi">▶️</div>
+        <div class="vinfo"><div class="vtitle">${sk.video.title}</div><div class="vchan">${sk.video.channel}</div></div>
+        <div class="varr">←</div>
+      </a>`:''}
+    </div>`;
+  } else if(curSec===1){
+    html=`<div class="card">
+      <div class="card-title"><span class="badge" style="background:rgba(0,200,83,0.15);color:#00c853">✅ كيف أتقن</span></div>
+      ${sk.master.map(m=>`<div class="step"><div class="snum" style="background:rgba(0,200,83,0.15);color:#00c853">✓</div><div class="stxt">${m.t}</div></div>`).join('')}
+      <div class="tip-gr">🏆 لما تحقق كل النقاط = اتقنت المهارة</div>
+    </div>`;
+  } else if(curSec===2){
+    const testsHtml=sk.tests.map((t,i)=>{
+      const v=parseFloat(scores[cat.id][sk.id][i])||0;
+      const g=v>0?getGrade(v,t.max):null;
+      const pct=Math.min(v/t.max*100,100);
+      return`<div class="test-item" style="border-color:${g?g.c+'44':'#2a2a4a'}">
+        <div class="test-top">
+          ${circleSVG(v,t.max,color)}
+          <div class="tinfo">
+            <div class="tname" style="color:${color}">${t.n}</div>
+            <div class="ttarget">الهدف: ${t.tgt}</div>
+            ${g?`<div class="tgrade" style="color:${g.c};background:${g.b}">${g.l==='A'?'✅ A ممتاز':g.l==='B'?'⚡ B جيد':'🔄 C يحتاج تحسين'}</div>`:''}
+          </div>
+        </div>
+        <div class="tinput-row">
+          <input class="tinput" type="number" min="0" max="${t.max}" value="${scores[cat.id][sk.id][i]}" placeholder="0" ${done?'disabled':''} style="border-color:${g?g.c+'66':'#3a3a5a'}" oninput="updateScore('${cat.id}','${sk.id}',${i},this.value)"/>
+          <div class="tunit">${t.unit}</div>
+        </div>
+        ${v>0?`<div class="prog-w"><div class="prog-f" style="width:${pct}%;background:${g?.c||'#444'}"></div></div>`:''}
+      </div>`;
+    }).join('');
+    const overallHtml=done?getOverall(cat,sk,color):'';
+    html=`<div class="card">
+      <div class="card-title"><span class="badge" style="background:rgba(255,152,0,0.15);color:#ff9800">🎯 اختبار الإتقان</span></div>
+      <div style="font-size:11px;color:#555;margin-bottom:10px">سجّل نتيجتك في كل اختبار</div>
+    </div>${testsHtml}${overallHtml}
+    ${!done?`<button class="submit-btn" style="background:linear-gradient(135deg,${color},${color}99);color:#000" onclick="submitTest('${cat.id}','${sk.id}')">✓ تأكيد النتائج</button>`:`<div class="submitted" style="color:#00c853">✅ تم حفظ النتائج</div>`}`;
+  } else if(curSec===3){
+    html=`<div class="card">
+      <div class="card-title"><span class="badge" style="background:rgba(255,82,82,0.15);color:#ff5252">❌ لو فشلت في الاختبار</span></div>
+    </div>
+    ${sk.fail.map(f=>`<div class="fail-item" style="border-color:${f.color}">
+      <div class="fail-title" style="color:${f.color}">⚠️ المشكلة: ${f.lvl}</div>
+      ${f.actions.map(a=>`<div class="fail-action"><div class="fail-icon">${a.i}</div><div class="fail-txt">${a.t}</div></div>`).join('')}
+    </div>`).join('')}
+    <div class="card" style="margin-top:4px">
+      <div class="card-title" style="font-size:12px;color:#f5c842">📌 القاعدة الذهبية عند الفشل</div>
+      <div class="step"><div class="snum" style="background:#f5c84222;color:#f5c842">1</div><div class="stxt"><strong>لا تزيد الصعوبة</strong> — ارجع للنسخة الأبسط أولاً</div></div>
+      <div class="step"><div class="snum" style="background:#f5c84222;color:#f5c842">2</div><div class="stxt"><strong>أبطئ السرعة لـ 50%</strong> — الإتقان يأتي بالبطء أولاً</div></div>
+      <div class="step"><div class="snum" style="background:#f5c84222;color:#f5c842">3</div><div class="stxt"><strong>كرر 3 أيام متواصلة</strong> — الجسم يحتاج تكراراً</div></div>
+      <div class="step"><div class="snum" style="background:#f5c84222;color:#f5c842">4</div><div class="stxt"><strong>أعد الاختبار بعد 3 أيام</strong> — مو في نفس اليوم</div></div>
+    </div>`;
+  }
+  document.getElementById('content').innerHTML=html;
+}
+
+function getOverall(cat,sk,color){
+  const grades=sk.tests.map((t,i)=>{const v=parseFloat(scores[cat.id][sk.id][i])||0;return getGrade(v,t.max).l;});
+  const aCount=grades.filter(g=>g==='A').length;
+  const overall=aCount===grades.length?'A':aCount>=grades.length/2?'B':'C';
+  const gc={A:'#00c853',B:'#f5c842',C:'#ff5252'};
+  const gb={A:'rgba(0,200,83,0.08)',B:'rgba(245,200,66,0.08)',C:'rgba(255,82,82,0.08)'};
+  const msgs={A:'اتقنت هذه المهارة 🔥',B:'أداء جيد — استمر في التطوير',C:'تحتاج مزيد من التدريب'};
+  return`<div class="overall" style="background:${gb[overall]};border-color:${gc[overall]}">
+    <div class="overall-grade" style="color:${gc[overall]}">${overall}</div>
+    <div style="font-size:14px;font-weight:700;color:#fff;margin-bottom:4px">نتيجتك الإجمالية</div>
+    <div style="font-size:12px;color:#ccc">${msgs[overall]}</div>
+    ${overall==='C'?`<button style="margin-top:10px;padding:7px 18px;border-radius:18px;border:1px solid #ff5252;background:rgba(255,82,82,0.1);color:#ff5252;cursor:pointer;font-size:11px;font-weight:700;font-family:inherit" onclick="setSec(3,document.querySelectorAll('.sec-tab')[3])">❌ كيف أصلح</button>`:''}
+  </div>`;
+}
+
+function setMain(i,btn){
+  curMain=i;curSub=0;curSec=0;
+  document.querySelectorAll('.main-tab').forEach((b,j)=>{b.className=`main-tab t${j+1}${j===i?' active':''}`;});
+  document.querySelectorAll('.sec-tab').forEach(b=>b.className=b.className.replace(' active',''));
+  document.querySelectorAll('.sec-tab')[0].className+=' active';
+  renderSubTabs();renderContent();
+}
+function setSub(i){
+  curSub=i;curSec=0;
+  document.querySelectorAll('.sec-tab').forEach(b=>b.className=b.className.replace(' active',''));
+  document.querySelectorAll('.sec-tab')[0].className+=' active';
+  renderSubTabs();renderContent();
+}
+function setSec(i,btn){
+  curSec=i;
+  document.querySelectorAll('.sec-tab').forEach((b,j)=>{b.className=b.className.replace(' active','');if(j===i)b.className+=' active';});
+  renderContent();
+}
+function updateScore(catId,skId,idx,val){scores[catId][skId][idx]=val;saveData();renderContent();}
+function submitTest(catId,skId){submitted[catId][skId]=true;saveData();showToast("✅ تم حفظ النتائج");renderContent();}
+
+renderSubTabs();renderContent();
+</script>
+
+<div style="position:fixed;bottom:0;left:0;right:0;background:#08081a;border-top:1px solid #2a2a4a;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;z-index:200;max-width:580px;margin:0 auto;">
+  <div style="font-size:10px;color:#555;font-family:Tajawal,sans-serif;direction:rtl;" id="save-status">⚡ البيانات محفوظة تلقائياً</div>
+  <button onclick="clearAllData()" style="font-size:10px;color:#ff5252;background:transparent;border:1px solid #ff525244;border-radius:8px;padding:4px 10px;cursor:pointer;font-family:Tajawal,sans-serif;font-weight:700;">🗑 مسح البيانات</button>
+</div>
+
+<script>
+// PWA Manifest
+const manifest={name:'دليل اللاعب الكامل',short_name:'دليل اللاعب',description:'دليل التطوير الشامل للاعب كرة القدم',start_url:'.',display:'standalone',background_color:'#06060f',theme_color:'#06060f',orientation:'portrait',icons:[{src:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%2306060f'/><text x='96' y='140' font-size='120' text-anchor='middle'>⚽</text></svg>",sizes:'192x192',type:'image/svg+xml'},{src:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%2306060f'/><text x='256' y='380' font-size='320' text-anchor='middle'>⚽</text></svg>",sizes:'512x512',type:'image/svg+xml'}]};
+const blob=new Blob([JSON.stringify(manifest)],{type:'application/json'});
+const url=URL.createObjectURL(blob);
+document.getElementById('pwa-manifest').href=url;
+
+// Show saved date
+const d=getSavedDate();
+if(d)document.getElementById('save-status').textContent='💾 آخر حفظ: '+d;
+
+// Register service worker for offline
+if('serviceWorker' in navigator){
+  const sw=`
+    const CACHE='player-guide-v1';
+    self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.add('/'))));
+    self.addEventListener('fetch',e=>e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request))));
+  `;
+  const swBlob=new Blob([sw],{type:'application/javascript'});
+  const swUrl=URL.createObjectURL(swBlob);
+  navigator.serviceWorker.register(swUrl).catch(()=>{});
+}
+</script>
+</body>
+</html>
